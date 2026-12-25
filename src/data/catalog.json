@@ -1,0 +1,2147 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "claap",
+      "name": "Claap",
+      "cat": "screen-recording",
+      "model": "freemium",
+      "desc": "Async meeting recorder and sales video workspace.",
+      "url": "https://www.claap.io",
+      "pricingUrl": "https://www.claap.io/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Growth",
+        "annualMonthly": 32,
+        "monthlyRate": 40,
+        "note": "Free $0; Growth $32/user/mo annual ($40 monthly); Business $60/$75",
+        "sourceUrl": "https://www.claap.io/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "jumpshare",
+      "name": "Jumpshare",
+      "cat": "screen-recording",
+      "model": "commercial",
+      "desc": "Fast file sharing with annotated screen recordings.",
+      "url": "https://jumpshare.com",
+      "pricingUrl": "https://jumpshare.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Business",
+        "annualMonthly": 12,
+        "monthlyRate": 16,
+        "note": "Business $12/user/mo billed annually ($16/user/mo monthly)",
+        "sourceUrl": "https://jumpshare.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "loom",
+      "name": "Loom",
+      "cat": "screen-recording",
+      "model": "freemium",
+      "desc": "Async screen recorder with AI summaries and links.",
+      "url": "https://www.loom.com",
+      "pricingUrl": "https://www.loom.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Business",
+        "annualMonthly": 18,
+        "monthlyRate": 21.69,
+        "note": "Starter $0 (25 videos, 5 min); Business $18/user/mo; Business+AI $24/user/mo (annual saves up to 17%)",
+        "sourceUrl": "https://www.loom.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "screen-studio",
+      "name": "Screen Studio",
+      "cat": "screen-recording",
+      "model": "commercial",
+      "desc": "macOS screen recorder with automatic smooth zoom.",
+      "url": "https://screen.studio",
+      "pricingUrl": "https://screen.studio/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Annual Subscription",
+        "annualMonthly": 9,
+        "monthlyRate": 29,
+        "note": "macOS recorder at $9/mo billed annually ($29 billed monthly)",
+        "sourceUrl": "https://screen.studio/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "screenpal",
+      "name": "ScreenPal",
+      "cat": "screen-recording",
+      "model": "freemium",
+      "desc": "Budget screen recorder, video editor, and host.",
+      "url": "https://screenpal.com",
+      "pricingUrl": "https://screenpal.com/plans",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Solo Deluxe",
+        "annualMonthly": 3,
+        "monthlyRate": 4,
+        "note": "Free $0; Solo Deluxe $3/mo annual ($4 monthly); Team $7.50-$8/user/mo",
+        "sourceUrl": "https://screenpal.com/plans",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "sendspark",
+      "name": "Sendspark",
+      "cat": "screen-recording",
+      "model": "commercial",
+      "desc": "Personalized outbound video clips at campaign scale.",
+      "url": "https://www.sendspark.com",
+      "pricingUrl": "https://www.sendspark.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Solo",
+        "annualMonthly": 39,
+        "monthlyRate": 49,
+        "note": "Solo $39/mo ($468/yr, $49 monthly); Plus $69/$99; Scale $299/mo",
+        "sourceUrl": "https://www.sendspark.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tella",
+      "name": "Tella",
+      "cat": "screen-recording",
+      "model": "commercial",
+      "desc": "Creator screen recorder with polished layout presets.",
+      "url": "https://www.tella.tv",
+      "pricingUrl": "https://www.tella.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Pro",
+        "annualMonthly": 16,
+        "monthlyRate": 24,
+        "note": "Pro $16/user/mo annual ($24 monthly) with custom branding and 4K export",
+        "sourceUrl": "https://www.tella.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vmaker",
+      "name": "Vmaker",
+      "cat": "screen-recording",
+      "model": "freemium",
+      "desc": "Screen recorder and AI video editing suite.",
+      "url": "https://www.vmaker.com",
+      "pricingUrl": "https://www.vmaker.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 18,
+        "monthlyRate": 24,
+        "note": "Free $0; Starter $18/mo ($216/yr, $24 monthly); Team $25-$39/mo",
+        "sourceUrl": "https://www.vmaker.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "zight",
+      "name": "Zight",
+      "cat": "screen-recording",
+      "model": "freemium",
+      "desc": "Instant screen capture, GIFs, and video sharing.",
+      "url": "https://zight.com",
+      "pricingUrl": "https://zight.com/pricing/",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Pro",
+        "annualMonthly": 9.95,
+        "monthlyRate": 12,
+        "note": "Free $0; Pro $9.95/user/mo annual ($12 monthly); Team $14-$18",
+        "sourceUrl": "https://zight.com/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "screenity-oss",
+      "name": "Screenity",
+      "cat": "screen-recording",
+      "model": "oss",
+      "desc": "Open-source browser screen recorder without accounts.",
+      "url": "https://github.com/alyssaxuu/screenity",
+      "pricingUrl": "https://github.com/alyssaxuu/screenity",
+      "rate": null,
+      "oss": {
+        "repo": "alyssaxuu/screenity",
+        "license": "GPL-3.0",
+        "stars": 19124,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "screentogif-oss",
+      "name": "ScreenToGif",
+      "cat": "screen-recording",
+      "model": "oss",
+      "desc": "Open-source screen, webcam, and GIF recorder.",
+      "url": "https://github.com/NickeManarin/ScreenToGif",
+      "pricingUrl": "https://github.com/NickeManarin/ScreenToGif",
+      "rate": null,
+      "oss": {
+        "repo": "NickeManarin/ScreenToGif",
+        "license": "MS-PL",
+        "stars": 28116,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "sharex-oss",
+      "name": "ShareX",
+      "cat": "screen-recording",
+      "model": "oss",
+      "desc": "Open-source Windows screen capture and sharing tool.",
+      "url": "https://github.com/ShareX/ShareX",
+      "pricingUrl": "https://github.com/ShareX/ShareX",
+      "rate": null,
+      "oss": {
+        "repo": "ShareX/ShareX",
+        "license": "GPL-3.0",
+        "stars": 42660,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "bandicam",
+      "name": "Bandicam",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Windows desktop and DirectX screen capture utility.",
+      "url": "https://www.bandicam.com",
+      "pricingUrl": "https://www.bandicam.com",
+      "rate": null
+    },
+    {
+      "slug": "berrycast",
+      "name": "Berrycast",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Async team screen recorder with shareable links.",
+      "url": "https://www.berrycast.com",
+      "pricingUrl": "https://www.berrycast.com",
+      "rate": null
+    },
+    {
+      "slug": "bombbomb",
+      "name": "BombBomb",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Video email platform for relationship sales teams.",
+      "url": "https://bombbomb.com",
+      "pricingUrl": "https://bombbomb.com",
+      "rate": null
+    },
+    {
+      "slug": "bonjoro",
+      "name": "Bonjoro",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Personal video onboarding clips for customer teams.",
+      "url": "https://www.bonjoro.com",
+      "pricingUrl": "https://www.bonjoro.com",
+      "rate": null
+    },
+    {
+      "slug": "borumi",
+      "name": "Cursorful",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Guided screen recorder for software walkthrough videos.",
+      "url": "https://cursorful.com",
+      "pricingUrl": "https://cursorful.com",
+      "rate": null
+    },
+    {
+      "slug": "bubbles",
+      "name": "Bubbles",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Collaborative screen recording and meeting note app.",
+      "url": "https://www.usebubbles.com",
+      "pricingUrl": "https://www.usebubbles.com",
+      "rate": null
+    },
+    {
+      "slug": "camtasia",
+      "name": "Camtasia",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Desktop screen recording and multi-track video editor.",
+      "url": "https://www.techsmith.com/camtasia/",
+      "pricingUrl": "https://www.techsmith.com/camtasia/",
+      "rate": null
+    },
+    {
+      "slug": "canvid",
+      "name": "Canvid",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Product demo recorder with camera framing controls.",
+      "url": "https://www.canvid.com",
+      "pricingUrl": "https://www.canvid.com",
+      "rate": null
+    },
+    {
+      "slug": "cleanshot-x",
+      "name": "CleanShot X",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "macOS capture utility with cloud video links.",
+      "url": "https://cleanshot.com",
+      "pricingUrl": "https://cleanshot.com",
+      "rate": null
+    },
+    {
+      "slug": "clipchamp-rec",
+      "name": "Clipchamp",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Browser screen recorder paired with timeline editing.",
+      "url": "https://clipchamp.com",
+      "pricingUrl": "https://clipchamp.com",
+      "rate": null
+    },
+    {
+      "slug": "demo-creator",
+      "name": "Wondershare DemoCreator",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Presentation and screen recorder with virtual camera.",
+      "url": "https://democreator.wondershare.com",
+      "pricingUrl": "https://democreator.wondershare.com",
+      "rate": null
+    },
+    {
+      "slug": "drift-video",
+      "name": "Hippo Video",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Sales video messaging tied to buyer conversations.",
+      "url": "https://www.hippovideo.io",
+      "pricingUrl": "https://www.hippovideo.io",
+      "rate": null
+    },
+    {
+      "slug": "droplr",
+      "name": "Droplr",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Team screenshot, GIF, and screen recording hub.",
+      "url": "https://droplr.com",
+      "pricingUrl": "https://droplr.com",
+      "rate": null
+    },
+    {
+      "slug": "dubb",
+      "name": "Dubb",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Actionable sales video messages and landing pages.",
+      "url": "https://dubb.com",
+      "pricingUrl": "https://dubb.com",
+      "rate": null
+    },
+    {
+      "slug": "flashback-rec",
+      "name": "FlashBack",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Windows screencast recorder with annotation tools.",
+      "url": "https://www.flashbackrecorder.com",
+      "pricingUrl": "https://www.flashbackrecorder.com",
+      "rate": null
+    },
+    {
+      "slug": "focusee",
+      "name": "FocuSee",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Auto-zoom screen recorder for product tutorials.",
+      "url": "https://gemoo.com/focusee/",
+      "pricingUrl": "https://gemoo.com/focusee/",
+      "rate": null
+    },
+    {
+      "slug": "kap-alt-screenity",
+      "name": "Cap",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Commercial Cap screen recorder with instant shares.",
+      "url": "https://cap.so",
+      "pricingUrl": "https://cap.so",
+      "rate": null
+    },
+    {
+      "slug": "komodo-decks",
+      "name": "Komodo Decks",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Lightweight async screen recording and SOP guides.",
+      "url": "https://komododecks.com",
+      "pricingUrl": "https://komododecks.com",
+      "rate": null
+    },
+    {
+      "slug": "movavi-screen",
+      "name": "Movavi Screen Recorder",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Desktop screen recorder for tutorials and calls.",
+      "url": "https://www.movavi.com/screen-recorder/",
+      "pricingUrl": "https://www.movavi.com/screen-recorder/",
+      "rate": null
+    },
+    {
+      "slug": "recordonce",
+      "name": "RecordJoy",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Automated screen recorder with built-in AI voice.",
+      "url": "https://www.recordjoy.com",
+      "pricingUrl": "https://www.recordjoy.com",
+      "rate": null
+    },
+    {
+      "slug": "screencharm",
+      "name": "ScreenCharm",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "macOS tutorial recorder with cursor zoom effects.",
+      "url": "https://screencharm.com",
+      "pricingUrl": "https://screencharm.com",
+      "rate": null
+    },
+    {
+      "slug": "screenflow",
+      "name": "ScreenFlow",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "macOS screencasting and timeline editing software.",
+      "url": "https://www.telestream.net/screenflow/",
+      "pricingUrl": "https://www.telestream.net/screenflow/",
+      "rate": null
+    },
+    {
+      "slug": "snagit",
+      "name": "Snagit",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Quick screen capture and annotated walkthrough tool.",
+      "url": "https://www.techsmith.com/snagit/",
+      "pricingUrl": "https://www.techsmith.com/snagit/",
+      "rate": null
+    },
+    {
+      "slug": "storyxpress",
+      "name": "StoryXpress",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Screen recording and video hosting for sales.",
+      "url": "https://storyxpress.co",
+      "pricingUrl": "https://storyxpress.co",
+      "rate": null
+    },
+    {
+      "slug": "vidmore-rec",
+      "name": "Icecream Screen Recorder",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "Multi-source desktop video and audio recorder.",
+      "url": "https://icecreamapps.com/Screen-Recorder/",
+      "pricingUrl": "https://icecreamapps.com/Screen-Recorder/",
+      "rate": null
+    },
+    {
+      "slug": "vidyard",
+      "name": "Vidyard",
+      "cat": "screen-recording",
+      "model": "quote",
+      "desc": "B2B sales video platform with CRM tracking.",
+      "url": "https://www.vidyard.com",
+      "pricingUrl": "https://www.vidyard.com",
+      "rate": null
+    },
+    {
+      "slug": "bunny-stream",
+      "name": "Bunny Stream",
+      "cat": "video-hosting",
+      "model": "commercial",
+      "desc": "Pay-as-you-go video encoding, storage, and CDN delivery.",
+      "url": "https://bunny.net/stream/",
+      "pricingUrl": "https://bunny.net/pricing/stream/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pay-as-you-go Min",
+        "annualMonthly": 1,
+        "monthlyRate": 1,
+        "note": "$1/mo account minimum; $0.01/GB storage and $0.01-$0.02/GB CDN delivery",
+        "sourceUrl": "https://bunny.net/pricing/stream/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "dacast",
+      "name": "Dacast",
+      "cat": "video-hosting",
+      "model": "commercial",
+      "desc": "Live and VOD streaming platform with paywalls.",
+      "url": "https://www.dacast.com",
+      "pricingUrl": "https://www.dacast.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 29,
+        "monthlyRate": 39,
+        "note": "Starter $29/mo annual ($39 monthly); Event $63/mo; Scale $165/$199",
+        "sourceUrl": "https://www.dacast.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "spotlightr",
+      "name": "Spotlightr",
+      "cat": "video-hosting",
+      "model": "commercial",
+      "desc": "Fast video hosting with interactive conversion CTAs.",
+      "url": "https://spotlightr.com",
+      "pricingUrl": "https://spotlightr.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Spark",
+        "annualMonthly": 13,
+        "monthlyRate": 15,
+        "note": "Spark $13/mo annual ($15 monthly); Aurora $21/$25; Polaris $55/$65; Galaxy $163/$195",
+        "sourceUrl": "https://spotlightr.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sproutvideo",
+      "name": "SproutVideo",
+      "cat": "video-hosting",
+      "model": "commercial",
+      "desc": "Ad-free B2B video hosting and marketing embeds.",
+      "url": "https://sproutvideo.com",
+      "pricingUrl": "https://sproutvideo.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Seed",
+        "annualMonthly": 12,
+        "monthlyRate": 15,
+        "note": "Seed $12/mo annual ($15 monthly); Sprout $35/$45; Tree $72/$95; Forest $195/$295",
+        "sourceUrl": "https://sproutvideo.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vimeo",
+      "name": "Vimeo",
+      "cat": "video-hosting",
+      "model": "freemium",
+      "desc": "Video hosting, collaboration, and ad-free player suite.",
+      "url": "https://vimeo.com",
+      "pricingUrl": "https://vimeo.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Creator",
+        "annualMonthly": 9,
+        "monthlyRate": 12,
+        "note": "Free $0; Creator $9/mo annual ($12 monthly); Core $24.50/$25; Pro $71/$75",
+        "sourceUrl": "https://vimeo.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "wistia",
+      "name": "Wistia",
+      "cat": "video-hosting",
+      "model": "freemium",
+      "desc": "Business video hosting with marketing lead analytics.",
+      "url": "https://wistia.com",
+      "pricingUrl": "https://wistia.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Business",
+        "annualMonthly": 79,
+        "monthlyRate": 99,
+        "note": "Free $0; Business $79/mo annual (250 GB+, 3+ users); Signals $329/mo annual",
+        "sourceUrl": "https://wistia.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "mediacms-oss",
+      "name": "MediaCMS",
+      "cat": "video-hosting",
+      "model": "oss",
+      "desc": "Open-source self-hosted video and media portal.",
+      "url": "https://github.com/mediacms-io/mediacms",
+      "pricingUrl": "https://github.com/mediacms-io/mediacms",
+      "rate": null,
+      "oss": {
+        "repo": "mediacms-io/mediacms",
+        "license": "AGPL-3.0",
+        "stars": 5219,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "peertube-oss",
+      "name": "PeerTube",
+      "cat": "video-hosting",
+      "model": "oss",
+      "desc": "Open-source federated self-hosted video streaming platform.",
+      "url": "https://github.com/Chocobozzz/PeerTube",
+      "pricingUrl": "https://github.com/Chocobozzz/PeerTube",
+      "rate": null,
+      "oss": {
+        "repo": "Chocobozzz/PeerTube",
+        "license": "AGPL-3.0",
+        "stars": 15478,
+        "pushedAt": "2026-12-22",
+        "archived": false
+      }
+    },
+    {
+      "slug": "whisper-ui-oss",
+      "name": "Whisper Desktop",
+      "cat": "video-hosting",
+      "model": "oss",
+      "desc": "Open-source desktop Whisper speech transcription tool.",
+      "url": "https://github.com/Const-me/Whisper",
+      "pricingUrl": "https://github.com/Const-me/Whisper",
+      "rate": null,
+      "oss": {
+        "repo": "Const-me/Whisper",
+        "license": "MPL-2.0",
+        "stars": 10722,
+        "pushedAt": "2026-09-22",
+        "archived": false
+      }
+    },
+    {
+      "slug": "adilo",
+      "name": "Adilo",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Cloud video hosting with DRM and analytics.",
+      "url": "https://adilo.com",
+      "pricingUrl": "https://adilo.com",
+      "rate": null
+    },
+    {
+      "slug": "api-video",
+      "name": "api.video",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Developer API for encoding and video delivery.",
+      "url": "https://api.video",
+      "pricingUrl": "https://api.video",
+      "rate": null
+    },
+    {
+      "slug": "brightcove",
+      "name": "Brightcove",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Enterprise video cloud for media and marketing.",
+      "url": "https://www.brightcove.com",
+      "pricingUrl": "https://www.brightcove.com",
+      "rate": null
+    },
+    {
+      "slug": "cincopa",
+      "name": "Cincopa",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Video, podcast, and media gallery hosting platform.",
+      "url": "https://www.cincopa.com",
+      "pricingUrl": "https://www.cincopa.com",
+      "rate": null
+    },
+    {
+      "slug": "converts-alt-warp",
+      "name": "Warpwire",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Team video hub built for marketing embeds.",
+      "url": "https://www.warpwire.com",
+      "pricingUrl": "https://www.warpwire.com",
+      "rate": null
+    },
+    {
+      "slug": "dyntube",
+      "name": "DynaTube",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Private business video hosting for teams and courses.",
+      "url": "https://www.dyntube.com",
+      "pricingUrl": "https://www.dyntube.com",
+      "rate": null
+    },
+    {
+      "slug": "echo360",
+      "name": "Echo360",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Video capture and engagement platform for training.",
+      "url": "https://echo360.com",
+      "pricingUrl": "https://echo360.com",
+      "rate": null
+    },
+    {
+      "slug": "gumlet",
+      "name": "Gumlet",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Video hosting, adaptive streaming, and DRM delivery.",
+      "url": "https://www.gumlet.com",
+      "pricingUrl": "https://www.gumlet.com",
+      "rate": null
+    },
+    {
+      "slug": "ignitespots-alt-ibm",
+      "name": "IBM Watson Media",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Enterprise live streaming and VOD media cloud.",
+      "url": "https://video.ibm.com",
+      "pricingUrl": "https://video.ibm.com",
+      "rate": null
+    },
+    {
+      "slug": "jw-player",
+      "name": "JW Player",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "High-scale HTML5 player and streaming monetization.",
+      "url": "https://jwplayer.com",
+      "pricingUrl": "https://jwplayer.com",
+      "rate": null
+    },
+    {
+      "slug": "kaltura",
+      "name": "Kaltura",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Modular video platform for enterprise and education.",
+      "url": "https://corp.kaltura.com",
+      "pricingUrl": "https://corp.kaltura.com",
+      "rate": null
+    },
+    {
+      "slug": "kato-alt-viddyoze",
+      "name": "Recast Studio",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Cloud video animation and template rendering host.",
+      "url": "https://recast.studio",
+      "pricingUrl": "https://recast.studio",
+      "rate": null
+    },
+    {
+      "slug": "killerplayer",
+      "name": "KillerPlayer",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Clean HTML5 player wrapper for marketing videos.",
+      "url": "https://killerplayer.com",
+      "pricingUrl": "https://killerplayer.com",
+      "rate": null
+    },
+    {
+      "slug": "movingimage",
+      "name": "movingimage",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Enterprise video management with European hosting.",
+      "url": "https://www.movingimage.com",
+      "pricingUrl": "https://www.movingimage.com",
+      "rate": null
+    },
+    {
+      "slug": "muse-ai",
+      "name": "Muse.ai",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Searchable video hosting with transcript indexing.",
+      "url": "https://muse.ai",
+      "pricingUrl": "https://muse.ai",
+      "rate": null
+    },
+    {
+      "slug": "panopto",
+      "name": "Panopto",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Enterprise video library and searchable lecture capture.",
+      "url": "https://www.panopto.com",
+      "pricingUrl": "https://www.panopto.com",
+      "rate": null
+    },
+    {
+      "slug": "qbrick",
+      "name": "Qbrick",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Nordic enterprise video platform for corporate streaming.",
+      "url": "https://www.qbrick.com",
+      "pricingUrl": "https://www.qbrick.com",
+      "rate": null
+    },
+    {
+      "slug": "swarmify",
+      "name": "Swarmify",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Buffered-free smart video acceleration for websites.",
+      "url": "https://swarmify.com",
+      "pricingUrl": "https://swarmify.com",
+      "rate": null
+    },
+    {
+      "slug": "twentythree",
+      "name": "TwentyThree",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Video marketing platform for demand generation teams.",
+      "url": "https://www.twentythree.com",
+      "pricingUrl": "https://www.twentythree.com",
+      "rate": null
+    },
+    {
+      "slug": "vbrick",
+      "name": "Vbrick",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Enterprise video distribution and town-hall broadcasting.",
+      "url": "https://vbrick.com",
+      "pricingUrl": "https://vbrick.com",
+      "rate": null
+    },
+    {
+      "slug": "vdocipher",
+      "name": "VdoCipher",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "DRM-protected video hosting against screen piracy.",
+      "url": "https://www.vdocipher.com",
+      "pricingUrl": "https://www.vdocipher.com",
+      "rate": null
+    },
+    {
+      "slug": "viostream",
+      "name": "Viostream",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Enterprise video hosting for internal communications.",
+      "url": "https://www.viostream.com",
+      "pricingUrl": "https://www.viostream.com",
+      "rate": null
+    },
+    {
+      "slug": "vooplayer",
+      "name": "Presto Player",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Interactive video hosting with lead capture gates.",
+      "url": "https://prestoplayer.com",
+      "pricingUrl": "https://prestoplayer.com",
+      "rate": null
+    },
+    {
+      "slug": "vturb",
+      "name": "VTurb",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Conversion-focused sales video player and analytics.",
+      "url": "https://www.vturb.com",
+      "pricingUrl": "https://www.vturb.com",
+      "rate": null
+    },
+    {
+      "slug": "wowza",
+      "name": "Wowza",
+      "cat": "video-hosting",
+      "model": "quote",
+      "desc": "Hybrid streaming server and cloud video delivery.",
+      "url": "https://www.wowza.com",
+      "pricingUrl": "https://www.wowza.com",
+      "rate": null
+    },
+    {
+      "slug": "descript",
+      "name": "Descript",
+      "cat": "ai-video-creation",
+      "model": "commercial",
+      "desc": "Transcript-first video, audio, and AI script editor.",
+      "url": "https://www.descript.com",
+      "pricingUrl": "https://www.descript.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Hobbyist",
+        "annualMonthly": 16,
+        "monthlyRate": 24,
+        "note": "Hobbyist $16/person/mo annual ($24 mo); Creator $24/$35; Business $50/$65",
+        "sourceUrl": "https://www.descript.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fliki",
+      "name": "Fliki",
+      "cat": "ai-video-creation",
+      "model": "freemium",
+      "desc": "AI text-to-video editor with realistic voiceovers.",
+      "url": "https://fliki.ai",
+      "pricingUrl": "https://fliki.ai/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Standard",
+        "annualMonthly": 28,
+        "monthlyRate": 28,
+        "note": "Free $0; Standard $28/user/mo; Premium $88/user/mo",
+        "sourceUrl": "https://fliki.ai/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "cat": "ai-video-creation",
+      "model": "freemium",
+      "desc": "AI presenter, translation, and video localization suite.",
+      "url": "https://www.heygen.com",
+      "pricingUrl": "https://www.heygen.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Creator",
+        "annualMonthly": 24,
+        "monthlyRate": 29,
+        "note": "Free $0; Creator $24/mo annual ($29 monthly); Pro $49/mo; Business $149/mo ($20/seat)",
+        "sourceUrl": "https://www.heygen.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "kapwing",
+      "name": "Kapwing",
+      "cat": "ai-video-creation",
+      "model": "freemium",
+      "desc": "Collaborative online video studio with AI tools.",
+      "url": "https://www.kapwing.com",
+      "pricingUrl": "https://www.kapwing.com/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Pro",
+        "annualMonthly": 16,
+        "monthlyRate": 24,
+        "note": "Free $0; Pro $16/user/mo annual ($24 monthly); Business $50/user/mo annual",
+        "sourceUrl": "https://www.kapwing.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "opusclip",
+      "name": "OpusClip",
+      "cat": "ai-video-creation",
+      "model": "freemium",
+      "desc": "AI repurposing tool turning long videos into shorts.",
+      "url": "https://www.opus.pro",
+      "pricingUrl": "https://www.opus.pro/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 14.5,
+        "monthlyRate": 15,
+        "note": "Free $0; Starter $14.50/mo ($174/yr, $15 monthly); Pro $29/mo",
+        "sourceUrl": "https://www.opus.pro/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "pictory",
+      "name": "Pictory",
+      "cat": "ai-video-creation",
+      "model": "commercial",
+      "desc": "Text-to-video generator for scripts and blog posts.",
+      "url": "https://pictory.ai",
+      "pricingUrl": "https://pictory.ai/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 25,
+        "monthlyRate": 29,
+        "note": "Starter $25/mo ($210/yr promo noted on site, $29 monthly); Professional $35/$59; Team $119/$199",
+        "sourceUrl": "https://pictory.ai/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "submagic",
+      "name": "Submagic",
+      "cat": "ai-video-creation",
+      "model": "commercial",
+      "desc": "Short-form AI captions, B-roll, and pacing editor.",
+      "url": "https://www.submagic.co",
+      "pricingUrl": "https://www.submagic.co/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 12,
+        "monthlyRate": 19,
+        "note": "Starter $12/mo ($144/yr, $19 monthly); Pro $23/$39; Business $41/$69",
+        "sourceUrl": "https://www.submagic.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "synthesia",
+      "name": "Synthesia",
+      "cat": "ai-video-creation",
+      "model": "freemium",
+      "desc": "AI avatar video platform for corporate training.",
+      "url": "https://www.synthesia.io",
+      "pricingUrl": "https://www.synthesia.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 14,
+        "monthlyRate": 19,
+        "note": "Basic $0; Starter $14/mo ($168/yr, $19 monthly); Pro $44/mo ($528/yr, $89 monthly)",
+        "sourceUrl": "https://www.synthesia.io/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "veed",
+      "name": "VEED.io",
+      "cat": "ai-video-creation",
+      "model": "commercial",
+      "desc": "Browser AI video editor with instant subtitles.",
+      "url": "https://www.veed.io",
+      "pricingUrl": "https://www.veed.io/pricing",
+      "rate": {
+        "unit": "per_creator",
+        "planName": "Creator",
+        "annualMonthly": 13,
+        "monthlyRate": 26,
+        "note": "Creator $13/user/mo annual (up to 50% off monthly); Pro $23/user/mo annual",
+        "sourceUrl": "https://www.veed.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "losslesscut-oss",
+      "name": "LosslessCut",
+      "cat": "ai-video-creation",
+      "model": "oss",
+      "desc": "Open-source lossless video and audio trimming tool.",
+      "url": "https://github.com/mifi/lossless-cut",
+      "pricingUrl": "https://github.com/mifi/lossless-cut",
+      "rate": null,
+      "oss": {
+        "repo": "mifi/lossless-cut",
+        "license": "GPL-2.0",
+        "stars": 47549,
+        "pushedAt": "2026-12-16",
+        "archived": false
+      }
+    },
+    {
+      "slug": "motion-canvas-oss",
+      "name": "Motion Canvas",
+      "cat": "ai-video-creation",
+      "model": "oss",
+      "desc": "Open-source TypeScript programmatic video animation editor.",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "pricingUrl": "https://github.com/motion-canvas/motion-canvas",
+      "rate": null,
+      "oss": {
+        "repo": "motion-canvas/motion-canvas",
+        "license": "MIT",
+        "stars": 21642,
+        "pushedAt": "2026-07-02",
+        "archived": false
+      }
+    },
+    {
+      "slug": "olive-oss",
+      "name": "Olive",
+      "cat": "ai-video-creation",
+      "model": "oss",
+      "desc": "Open-source non-linear video editing application.",
+      "url": "https://github.com/olive-editor/olive",
+      "pricingUrl": "https://github.com/olive-editor/olive",
+      "rate": null,
+      "oss": {
+        "repo": "olive-editor/olive",
+        "license": "GPL-3.0",
+        "stars": 9178,
+        "pushedAt": "2024-12-05",
+        "archived": false
+      }
+    },
+    {
+      "slug": "shotcut-oss",
+      "name": "Shotcut",
+      "cat": "ai-video-creation",
+      "model": "oss",
+      "desc": "Open-source cross-platform timeline video editor.",
+      "url": "https://github.com/mltframework/shotcut",
+      "pricingUrl": "https://github.com/mltframework/shotcut",
+      "rate": null,
+      "oss": {
+        "repo": "mltframework/shotcut",
+        "license": "GPL-3.0",
+        "stars": 16050,
+        "pushedAt": "2026-12-22",
+        "archived": false
+      }
+    },
+    {
+      "slug": "animaker",
+      "name": "Animaker",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Cloud animation maker for marketing and HR teams.",
+      "url": "https://www.animaker.com",
+      "pricingUrl": "https://www.animaker.com",
+      "rate": null
+    },
+    {
+      "slug": "arcads",
+      "name": "Arcads",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI actor video maker for paid social tests.",
+      "url": "https://www.arcads.ai",
+      "pricingUrl": "https://www.arcads.ai",
+      "rate": null
+    },
+    {
+      "slug": "argil",
+      "name": "Argil",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI creator clone studio for repeatable videos.",
+      "url": "https://www.argil.ai",
+      "pricingUrl": "https://www.argil.ai",
+      "rate": null
+    },
+    {
+      "slug": "biteable",
+      "name": "Biteable",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Quick branded video maker for internal teams.",
+      "url": "https://biteable.com",
+      "pricingUrl": "https://biteable.com",
+      "rate": null
+    },
+    {
+      "slug": "capcut",
+      "name": "CapCut",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Cross-platform video editor with social clip templates.",
+      "url": "https://www.capcut.com",
+      "pricingUrl": "https://www.capcut.com",
+      "rate": null
+    },
+    {
+      "slug": "captions-ai",
+      "name": "Captions",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI talking-head editor with auto eye contact.",
+      "url": "https://www.captions.ai",
+      "pricingUrl": "https://www.captions.ai",
+      "rate": null
+    },
+    {
+      "slug": "colossyan",
+      "name": "Colossyan",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI avatar studio built for workplace learning.",
+      "url": "https://www.colossyan.com",
+      "pricingUrl": "https://www.colossyan.com",
+      "rate": null
+    },
+    {
+      "slug": "creatify",
+      "name": "Creatify",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI video ad generator from product URLs.",
+      "url": "https://creatify.ai",
+      "pricingUrl": "https://creatify.ai",
+      "rate": null
+    },
+    {
+      "slug": "d-id",
+      "name": "D-ID",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI talking avatar and interactive video agents.",
+      "url": "https://www.d-id.com",
+      "pricingUrl": "https://www.d-id.com",
+      "rate": null
+    },
+    {
+      "slug": "gling",
+      "name": "Gling",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI rough-cut editor for talking-head YouTube creators.",
+      "url": "https://www.gling.ai",
+      "pricingUrl": "https://www.gling.ai",
+      "rate": null
+    },
+    {
+      "slug": "invideo",
+      "name": "InVideo",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Prompt-to-video editor with stock media library.",
+      "url": "https://invideo.io",
+      "pricingUrl": "https://invideo.io",
+      "rate": null
+    },
+    {
+      "slug": "klap",
+      "name": "Klap",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI vertical clip generator from podcast recordings.",
+      "url": "https://klap.app",
+      "pricingUrl": "https://klap.app",
+      "rate": null
+    },
+    {
+      "slug": "kling-ai",
+      "name": "Kling AI",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Generative AI video studio for cinematic clips.",
+      "url": "https://klingai.com",
+      "pricingUrl": "https://klingai.com",
+      "rate": null
+    },
+    {
+      "slug": "luma-dream",
+      "name": "Luma Dream Machine",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Generative video model for realistic motion clips.",
+      "url": "https://lumalabs.ai",
+      "pricingUrl": "https://lumalabs.ai",
+      "rate": null
+    },
+    {
+      "slug": "munch",
+      "name": "Munch",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI clip extractor tuned for social engagement.",
+      "url": "https://www.getmunch.com",
+      "pricingUrl": "https://www.getmunch.com",
+      "rate": null
+    },
+    {
+      "slug": "pika-art",
+      "name": "Pika",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI video generator for stylized motion scenes.",
+      "url": "https://pika.art",
+      "pricingUrl": "https://pika.art",
+      "rate": null
+    },
+    {
+      "slug": "renderforest",
+      "name": "Renderforest",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Browser video, logo, and explainer template suite.",
+      "url": "https://www.renderforest.com",
+      "pricingUrl": "https://www.renderforest.com",
+      "rate": null
+    },
+    {
+      "slug": "revid",
+      "name": "Revid.ai",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Script-to-short-video automation studio for creators.",
+      "url": "https://www.revid.ai",
+      "pricingUrl": "https://www.revid.ai",
+      "rate": null
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Generative AI video creation and editing studio.",
+      "url": "https://runwayml.com",
+      "pricingUrl": "https://runwayml.com",
+      "rate": null
+    },
+    {
+      "slug": "sendshort",
+      "name": "SendShort",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Automated vertical captions and short-video scheduler.",
+      "url": "https://sendshort.ai",
+      "pricingUrl": "https://sendshort.ai",
+      "rate": null
+    },
+    {
+      "slug": "timebolt",
+      "name": "TimeBolt",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Fast jump-cut desktop tool removing dead air.",
+      "url": "https://www.timebolt.io",
+      "pricingUrl": "https://www.timebolt.io",
+      "rate": null
+    },
+    {
+      "slug": "vizard",
+      "name": "Vizard.ai",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "AI webinar and podcast clip repurposing platform.",
+      "url": "https://vizard.ai",
+      "pricingUrl": "https://vizard.ai",
+      "rate": null
+    },
+    {
+      "slug": "vyond",
+      "name": "Vyond",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Enterprise animated explainer video builder.",
+      "url": "https://www.vyond.com",
+      "pricingUrl": "https://www.vyond.com",
+      "rate": null
+    },
+    {
+      "slug": "wisecut",
+      "name": "Wisecut",
+      "cat": "ai-video-creation",
+      "model": "quote",
+      "desc": "Automated silence removal and jump-cut video editor.",
+      "url": "https://www.wisecut.video",
+      "pricingUrl": "https://www.wisecut.video",
+      "rate": null
+    },
+    {
+      "slug": "buzzsprout",
+      "name": "Buzzsprout",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Podcast hosting with directories, chapters, and stats.",
+      "url": "https://www.buzzsprout.com",
+      "pricingUrl": "https://www.buzzsprout.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Entry Paid",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "note": "Paid hosting tiers at $15/mo, $25/mo, and $30/mo ($5/mo optional add-on)",
+        "sourceUrl": "https://www.buzzsprout.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "captivate",
+      "name": "Captivate",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Growth-focused podcast hosting with unlimited shows.",
+      "url": "https://www.captivate.fm",
+      "pricingUrl": "https://www.captivate.fm/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal",
+        "annualMonthly": 17,
+        "monthlyRate": 19,
+        "note": "Personal $17/mo annual ($19 monthly); Professional $44/mo; Business $90/mo",
+        "sourceUrl": "https://www.captivate.fm/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "castos",
+      "name": "Castos",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Audio and private podcast hosting with WordPress sync.",
+      "url": "https://castos.com",
+      "pricingUrl": "https://castos.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 15.83,
+        "monthlyRate": 19,
+        "note": "Starter $190/yr ($15.83/mo, $19 monthly); Growth $490/yr; Pro $990/yr",
+        "sourceUrl": "https://castos.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "podbean",
+      "name": "Podbean",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Unlimited audio podcast hosting and monetization.",
+      "url": "https://www.podbean.com",
+      "pricingUrl": "https://www.podbean.com/podcast-hosting-pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Unlimited Audio",
+        "annualMonthly": 12,
+        "monthlyRate": 17,
+        "note": "Unlimited Audio $12/mo annual ($17 monthly); Plus $29/$39; Network $79/$99; $129",
+        "sourceUrl": "https://www.podbean.com/podcast-hosting-pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "riverside",
+      "name": "Riverside",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Local 4K remote recording studio for podcasts.",
+      "url": "https://riverside.fm",
+      "pricingUrl": "https://riverside.fm/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 24,
+        "monthlyRate": 35,
+        "note": "Pro $24/mo annual ($288/yr, $35 monthly); Grow $34/$45; Webinar $79/$99",
+        "sourceUrl": "https://riverside.fm/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "simplecast",
+      "name": "Simplecast",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Podcast hosting, analytics, and distribution platform.",
+      "url": "https://www.simplecast.com",
+      "pricingUrl": "https://www.simplecast.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 13.5,
+        "monthlyRate": 15,
+        "note": "Basic $13.50/mo annual ($15 monthly); Essential $31.50/mo annual ($35 monthly)",
+        "sourceUrl": "https://www.simplecast.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "spreaker",
+      "name": "Spreaker",
+      "cat": "podcast-production",
+      "model": "freemium",
+      "desc": "Podcast hosting with dynamic ad insertion tools.",
+      "url": "https://www.spreaker.com",
+      "pricingUrl": "https://www.spreaker.com/plans",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "On-Air Talent",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "note": "Free $0; On-Air Talent $20/mo; Broadcaster $50/mo; Anchorman $250/mo",
+        "sourceUrl": "https://www.spreaker.com/plans",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "transistor",
+      "name": "Transistor",
+      "cat": "podcast-production",
+      "model": "commercial",
+      "desc": "Multi-show podcast hosting with private feeds.",
+      "url": "https://transistor.fm",
+      "pricingUrl": "https://transistor.fm/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 15.83,
+        "monthlyRate": 19,
+        "note": "Starter $19/mo (17% annual discount ~$15.83/mo); Pro $49/mo; Business $99/mo",
+        "sourceUrl": "https://transistor.fm/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "azuracast-oss",
+      "name": "AzuraCast",
+      "cat": "podcast-production",
+      "model": "oss",
+      "desc": "Open-source self-hosted web radio management suite.",
+      "url": "https://github.com/AzuraCast/AzuraCast",
+      "pricingUrl": "https://github.com/AzuraCast/AzuraCast",
+      "rate": null,
+      "oss": {
+        "repo": "AzuraCast/AzuraCast",
+        "license": "AGPL-3.0",
+        "stars": 4157,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "castopod-oss",
+      "name": "Castopod",
+      "cat": "podcast-production",
+      "model": "oss",
+      "desc": "Open-source self-hosted podcast hosting platform.",
+      "url": "https://github.com/ad-aures/castopod",
+      "pricingUrl": "https://github.com/ad-aures/castopod",
+      "rate": null,
+      "oss": {
+        "repo": "ad-aures/castopod",
+        "license": "AGPL-3.0",
+        "stars": 886,
+        "pushedAt": "2026-12-18",
+        "archived": false
+      }
+    },
+    {
+      "slug": "acast",
+      "name": "Acast",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Podcast hosting and global ad marketplace network.",
+      "url": "https://www.acast.com",
+      "pricingUrl": "https://www.acast.com",
+      "rate": null
+    },
+    {
+      "slug": "adobe-podcast",
+      "name": "Adobe Podcast",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Browser speech enhancement and mic-check audio tools.",
+      "url": "https://podcast.adobe.com",
+      "pricingUrl": "https://podcast.adobe.com",
+      "rate": null
+    },
+    {
+      "slug": "auphonic",
+      "name": "Auphonic",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Automated loudness leveling and audio post-production.",
+      "url": "https://auphonic.com",
+      "pricingUrl": "https://auphonic.com",
+      "rate": null
+    },
+    {
+      "slug": "bcast",
+      "name": "bCast",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "B2B podcast hosting built for SaaS marketing.",
+      "url": "https://bcast.fm",
+      "pricingUrl": "https://bcast.fm",
+      "rate": null
+    },
+    {
+      "slug": "castmagic",
+      "name": "Castmagic",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Audio-to-content AI workspace for podcast teams.",
+      "url": "https://www.castmagic.io",
+      "pricingUrl": "https://www.castmagic.io",
+      "rate": null
+    },
+    {
+      "slug": "cleanfeed",
+      "name": "Cleanfeed",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Live browser audio studio for remote interviews.",
+      "url": "https://cleanfeed.net",
+      "pricingUrl": "https://cleanfeed.net",
+      "rate": null
+    },
+    {
+      "slug": "deciphr",
+      "name": "Deciphr AI",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "AI podcast transcripts, chapters, and show notes.",
+      "url": "https://www.deciphr.ai",
+      "pricingUrl": "https://www.deciphr.ai",
+      "rate": null
+    },
+    {
+      "slug": "elevenlabs-dub",
+      "name": "ElevenLabs Studio",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "AI voice generation, dubbing, and audio translation.",
+      "url": "https://elevenlabs.io",
+      "pricingUrl": "https://elevenlabs.io",
+      "rate": null
+    },
+    {
+      "slug": "fireside",
+      "name": "Fireside",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Simple podcast hosting with built-in show websites.",
+      "url": "https://fireside.fm",
+      "pricingUrl": "https://fireside.fm",
+      "rate": null
+    },
+    {
+      "slug": "libsyn",
+      "name": "Libsyn",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Long-running podcast hosting and ad network.",
+      "url": "https://libsyn.com",
+      "pricingUrl": "https://libsyn.com",
+      "rate": null
+    },
+    {
+      "slug": "murf-ai",
+      "name": "Murf AI",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Studio AI voiceover tool for explainer videos.",
+      "url": "https://murf.ai",
+      "pricingUrl": "https://murf.ai",
+      "rate": null
+    },
+    {
+      "slug": "podcastle",
+      "name": "Podcastle",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Browser audio recorder, editor, and AI cleanup.",
+      "url": "https://podcastle.ai",
+      "pricingUrl": "https://podcastle.ai",
+      "rate": null
+    },
+    {
+      "slug": "podpage",
+      "name": "Podpage",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Automated website builder for podcast RSS feeds.",
+      "url": "https://www.podpage.com",
+      "pricingUrl": "https://www.podpage.com",
+      "rate": null
+    },
+    {
+      "slug": "podsqueeze",
+      "name": "Podsqueeze",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "AI show notes, clips, and podcast newsletters.",
+      "url": "https://podsqueeze.com",
+      "pricingUrl": "https://podsqueeze.com",
+      "rate": null
+    },
+    {
+      "slug": "redcircle",
+      "name": "RedCircle",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Podcast hosting, cross-promotion, and ad tools.",
+      "url": "https://redcircle.com",
+      "pricingUrl": "https://redcircle.com",
+      "rate": null
+    },
+    {
+      "slug": "resonaterec",
+      "name": "Resonate Recordings",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Podcast production platform with remote recording.",
+      "url": "https://resonaterecordings.com",
+      "pricingUrl": "https://resonaterecordings.com",
+      "rate": null
+    },
+    {
+      "slug": "squadcast",
+      "name": "SquadCast",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Browser remote recording studio now bundled with Descript.",
+      "url": "https://squadcast.fm",
+      "pricingUrl": "https://squadcast.fm",
+      "rate": null
+    },
+    {
+      "slug": "swell-ai",
+      "name": "Swell AI",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Automated podcast summaries, timestamps, and articles.",
+      "url": "https://www.swellai.com",
+      "pricingUrl": "https://www.swellai.com",
+      "rate": null
+    },
+    {
+      "slug": "wavve",
+      "name": "Wavve",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Animated audiograms for promoting podcast clips.",
+      "url": "https://wavve.co",
+      "pricingUrl": "https://wavve.co",
+      "rate": null
+    },
+    {
+      "slug": "wellsaid",
+      "name": "WellSaid Labs",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Enterprise AI voice generation for L&D teams.",
+      "url": "https://www.wellsaidlabs.com",
+      "pricingUrl": "https://www.wellsaidlabs.com",
+      "rate": null
+    },
+    {
+      "slug": "zencastr",
+      "name": "Zencastr",
+      "cat": "podcast-production",
+      "model": "quote",
+      "desc": "Multi-track remote audio and video podcast recorder.",
+      "url": "https://zencastr.com",
+      "pricingUrl": "https://zencastr.com",
+      "rate": null
+    },
+    {
+      "slug": "ecamm-live",
+      "name": "Ecamm Live",
+      "cat": "streaming-studios",
+      "model": "commercial",
+      "desc": "macOS live production studio with guest feeds.",
+      "url": "https://www.ecamm.com",
+      "pricingUrl": "https://www.ecamm.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 16,
+        "monthlyRate": 20,
+        "note": "Standard $16/mo ($192/yr); Pro $32/mo ($384/yr) for macOS live studio",
+        "sourceUrl": "https://www.ecamm.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "onestream",
+      "name": "OneStream Live",
+      "cat": "streaming-studios",
+      "model": "freemium",
+      "desc": "Cloud live streaming for pre-recorded and live video.",
+      "url": "https://onestream.live",
+      "pricingUrl": "https://onestream.live/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 15,
+        "note": "Free $0; Basic $10/mo annual ($15 monthly); Standard $30/$39; Pro $49/$99",
+        "sourceUrl": "https://onestream.live/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "restream",
+      "name": "Restream",
+      "cat": "streaming-studios",
+      "model": "freemium",
+      "desc": "Multistreaming hub and browser broadcast studio.",
+      "url": "https://restream.io",
+      "pricingUrl": "https://restream.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 19,
+        "monthlyRate": 29,
+        "note": "Free $0; Standard $19/mo annual ($29 monthly); Pro $49/$59; Business $239/$299",
+        "sourceUrl": "https://restream.io/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "streamyard",
+      "name": "StreamYard",
+      "cat": "streaming-studios",
+      "model": "freemium",
+      "desc": "Browser live-streaming studio with guest panels.",
+      "url": "https://streamyard.com",
+      "pricingUrl": "https://streamyard.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core",
+        "annualMonthly": 14,
+        "monthlyRate": 18,
+        "note": "Free $0; Core $14/mo annual ($18 monthly); Advanced $35/$44; Teams $68/$88",
+        "sourceUrl": "https://streamyard.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "obs-studio-oss",
+      "name": "OBS Studio",
+      "cat": "streaming-studios",
+      "model": "oss",
+      "desc": "Open-source video recording and live streaming studio.",
+      "url": "https://github.com/obsproject/obs-studio",
+      "pricingUrl": "https://github.com/obsproject/obs-studio",
+      "rate": null,
+      "oss": {
+        "repo": "obsproject/obs-studio",
+        "license": "GPL-2.0",
+        "stars": 81660,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "owncast-oss",
+      "name": "Owncast",
+      "cat": "streaming-studios",
+      "model": "oss",
+      "desc": "Open-source self-hosted live video streaming server.",
+      "url": "https://github.com/owncast/owncast",
+      "pricingUrl": "https://github.com/owncast/owncast",
+      "rate": null,
+      "oss": {
+        "repo": "owncast/owncast",
+        "license": "MIT",
+        "stars": 11779,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "airmix",
+      "name": "Teradek",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "iOS live broadcast mixer with remote sources.",
+      "url": "https://teradek.com",
+      "pricingUrl": "https://teradek.com",
+      "rate": null
+    },
+    {
+      "slug": "be-live",
+      "name": "Be.Live",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Browser talk-show live studio with branded overlays.",
+      "url": "https://be.live",
+      "pricingUrl": "https://be.live",
+      "rate": null
+    },
+    {
+      "slug": "boxcast",
+      "name": "BoxCast",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Automated HD live streaming for organizations.",
+      "url": "https://www.boxcast.com",
+      "pricingUrl": "https://www.boxcast.com",
+      "rate": null
+    },
+    {
+      "slug": "brandlive",
+      "name": "Brandlive",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Corporate broadcast platform for executive town halls.",
+      "url": "https://www.brandlive.com",
+      "pricingUrl": "https://www.brandlive.com",
+      "rate": null
+    },
+    {
+      "slug": "camo-studio",
+      "name": "Camo Studio",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Use phones and DSLR cameras as studio webcams.",
+      "url": "https://reincubate.com/camo/",
+      "pricingUrl": "https://reincubate.com/camo/",
+      "rate": null
+    },
+    {
+      "slug": "castr",
+      "name": "Castr",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Cloud multistreaming, hosting, and IP camera relay.",
+      "url": "https://castr.com",
+      "pricingUrl": "https://castr.com",
+      "rate": null
+    },
+    {
+      "slug": "church-alt-resi",
+      "name": "Subsplash Live",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Reliable cloud broadcast delivery for recurring events.",
+      "url": "https://www.subsplash.com",
+      "pricingUrl": "https://www.subsplash.com",
+      "rate": null
+    },
+    {
+      "slug": "detail-co",
+      "name": "Detail",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "AI multi-camera recording studio on Apple devices.",
+      "url": "https://detail.co",
+      "pricingUrl": "https://detail.co",
+      "rate": null
+    },
+    {
+      "slug": "epoccam",
+      "name": "Elgato Studio",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Wireless iPhone webcam companion for live streams.",
+      "url": "https://www.elgato.com",
+      "pricingUrl": "https://www.elgato.com",
+      "rate": null
+    },
+    {
+      "slug": "evmux",
+      "name": "Evmux",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Browser pro-scene switcher for live broadcasts.",
+      "url": "https://evmux.com",
+      "pricingUrl": "https://evmux.com",
+      "rate": null
+    },
+    {
+      "slug": "goldcast",
+      "name": "Goldcast",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "B2B event streaming platform with replay clips.",
+      "url": "https://www.goldcast.io",
+      "pricingUrl": "https://www.goldcast.io",
+      "rate": null
+    },
+    {
+      "slug": "gyre-pro",
+      "name": "Gyre",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Continuous YouTube and Twitch pre-recorded streaming.",
+      "url": "https://gyre.pro",
+      "pricingUrl": "https://gyre.pro",
+      "rate": null
+    },
+    {
+      "slug": "livepush",
+      "name": "Livepush",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Cloud RTMP multistreaming for social destinations.",
+      "url": "https://livepush.io",
+      "pricingUrl": "https://livepush.io",
+      "rate": null
+    },
+    {
+      "slug": "loola-tv",
+      "name": "Loola.tv",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Cloud multistreaming dashboard for social channels.",
+      "url": "https://loola.tv",
+      "pricingUrl": "https://loola.tv",
+      "rate": null
+    },
+    {
+      "slug": "manycam",
+      "name": "ManyCam",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Virtual camera switcher for streams and webinars.",
+      "url": "https://manycam.com",
+      "pricingUrl": "https://manycam.com",
+      "rate": null
+    },
+    {
+      "slug": "meld-studio",
+      "name": "Meld Studio",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Modern live broadcast studio for desktop creators.",
+      "url": "https://meldstudio.co",
+      "pricingUrl": "https://meldstudio.co",
+      "rate": null
+    },
+    {
+      "slug": "mmhmm",
+      "name": "mmhmm",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Interactive video presentation studio for remote calls.",
+      "url": "https://www.mmhmm.app",
+      "pricingUrl": "https://www.mmhmm.app",
+      "rate": null
+    },
+    {
+      "slug": "prism-live",
+      "name": "PRISM Live Studio",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Multi-platform live streaming studio app.",
+      "url": "https://prismlive.com",
+      "pricingUrl": "https://prismlive.com",
+      "rate": null
+    },
+    {
+      "slug": "resivideo",
+      "name": "Resi",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Resilient live streaming encoding for multi-site events.",
+      "url": "https://resi.io",
+      "pricingUrl": "https://resi.io",
+      "rate": null
+    },
+    {
+      "slug": "sequel-io",
+      "name": "Sequel.io",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Embeddable live video events inside marketing sites.",
+      "url": "https://www.sequel.io",
+      "pricingUrl": "https://www.sequel.io",
+      "rate": null
+    },
+    {
+      "slug": "socialive",
+      "name": "Socialive",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Enterprise video recording and live event studio.",
+      "url": "https://www.socialive.us",
+      "pricingUrl": "https://www.socialive.us",
+      "rate": null
+    },
+    {
+      "slug": "streamlabs",
+      "name": "Streamlabs",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Live streaming software with overlays and alerts.",
+      "url": "https://streamlabs.com",
+      "pricingUrl": "https://streamlabs.com",
+      "rate": null
+    },
+    {
+      "slug": "streamster",
+      "name": "Streamster",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Lightweight cloud multistreaming and live backup app.",
+      "url": "https://streamster.io",
+      "pricingUrl": "https://streamster.io",
+      "rate": null
+    },
+    {
+      "slug": "switcher-studio",
+      "name": "Switcher Studio",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Multi-iPhone live switching and recording studio.",
+      "url": "https://www.switcherstudio.com",
+      "pricingUrl": "https://www.switcherstudio.com",
+      "rate": null
+    },
+    {
+      "slug": "upstream-so",
+      "name": "Upstream",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "24/7 cloud streaming studio for looping broadcasts.",
+      "url": "https://upstream.so",
+      "pricingUrl": "https://upstream.so",
+      "rate": null
+    },
+    {
+      "slug": "vmix",
+      "name": "vMix",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Windows live production switcher for multi-cam shows.",
+      "url": "https://www.vmix.com",
+      "pricingUrl": "https://www.vmix.com",
+      "rate": null
+    },
+    {
+      "slug": "wirecast",
+      "name": "Wirecast",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Live video streaming and production switcher software.",
+      "url": "https://www.telestream.net/wirecast/",
+      "pricingUrl": "https://www.telestream.net/wirecast/",
+      "rate": null
+    },
+    {
+      "slug": "xsplit",
+      "name": "XSplit",
+      "cat": "streaming-studios",
+      "model": "quote",
+      "desc": "Windows live streaming and camera scene studio.",
+      "url": "https://www.xsplit.com",
+      "pricingUrl": "https://www.xsplit.com",
+      "rate": null
+    }
+  ]
+}

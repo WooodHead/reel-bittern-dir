@@ -1,0 +1,177 @@
+{
+  "slug": "ai-video-editors-and-avatar-pricing-2026",
+  "title": "2026 AI Video Editors, Clips & Avatar Pricing Guide",
+  "subtitle": "Rate cards, credits/minutes vs seat budgeting guidance, and worked cost tables across Descript, VEED.io, Kapwing, Synthesia, HeyGen, Pictory, Fliki, OpusClip, and Submagic.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing and SPDX reference only. This guide is NOT copyright clearance, broadcast compliance review, or synthetic-media likeness authorization. ReelBittern does not list piracy or copyright-downloader tools. Published USD rates were verified on 2026-12-25; verify current minute caps, credit packs, seat fees, and likeness consent requirements directly with each vendor.",
+  "sections": [
+    {
+      "heading": "Executive Summary & Tool Categories",
+      "paragraphs": [
+        "ReelBittern tracks 37 AI video creation platforms inside its 174-platform catalog verified on 2026-12-25. Nine publish clear 2026 USD rate cards covering three distinct jobs: transcript-based/browser editors (Descript, VEED.io, Kapwing), AI avatar and text-to-video generators (Synthesia, HeyGen, Pictory, Fliki), and short-form clipping or captioning tools (OpusClip, Submagic).",
+        "Buying the wrong billing model drives most overspend. Editors charge per seat, whereas avatar generators, clip repurposers, and caption tools rely mainly on flat-tier subscriptions tied to monthly generation minutes, credits, or export volume."
+      ],
+      "bullets": [
+        "Per-seat editors start at $13/user/mo annual (VEED.io Creator) and $16/user/mo annual (Descript Hobbyist and Kapwing Pro), rising to $23–$24/user/mo for mid tiers and $50/user/mo for Business tiers.",
+        "Flat-tier avatar studios span Synthesia ($14/mo Starter, $44/mo Pro annual) and HeyGen ($24/mo Creator annual, $49/mo Pro, $149/mo Business with $20/seat noted).",
+        "Text-to-video and repurposing entry tiers sit between $12/mo and $28/mo: Submagic Starter $12/mo ($144/yr), OpusClip Starter $14.50/mo ($174/yr), Pictory Starter $25/mo ($210/yr promo noted on site), and Fliki Standard $28/user/mo."
+      ]
+    },
+    {
+      "heading": "Verified 2026 USD Rate Cards (9 AI Video Platforms)",
+      "paragraphs": [
+        "Every entry price, monthly comparison, and tier ladder below reflects public USD rate cards verified on 2026-12-25. Note that annual discounts vary sharply: VEED.io cuts monthly billing by up to 50% ($13 vs $26), and Synthesia Pro drops from $89/mo monthly to $44/mo annual."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Job Focus",
+          "Billing Model",
+          "Access",
+          "Entry (Annual)",
+          "Entry (Monthly)",
+          "Verified Tier Ladder"
+        ],
+        "rows": [
+          ["Submagic", "Short-form captions", "Flat tier", "Commercial", "$12/mo", "$19/mo", "Starter $12/mo ($144/yr, $19 monthly); Pro $23/$39; Business $41/$69"],
+          ["VEED.io", "Browser video editor", "Per creator", "Commercial", "$13/mo", "$26/mo", "Creator $13/user/mo annual (up to 50% off monthly); Pro $23/user/mo annual"],
+          ["Synthesia", "AI avatar studio", "Flat tier", "Freemium", "$14/mo", "$19/mo", "Basic $0; Starter $14/mo ($168/yr, $19 monthly); Pro $44/mo ($528/yr, $89 monthly)"],
+          ["OpusClip", "Long-to-short clipping", "Flat tier", "Freemium", "$14.50/mo", "$15/mo", "Free $0; Starter $14.50/mo ($174/yr, $15 monthly); Pro $29/mo"],
+          ["Descript", "Transcript video editor", "Per creator", "Commercial", "$16/mo", "$24/mo", "Hobbyist $16/person/mo annual ($24 mo); Creator $24/$35; Business $50/$65"],
+          ["Kapwing", "Browser team editor", "Per creator", "Freemium", "$16/mo", "$24/mo", "Free $0; Pro $16/user/mo annual ($24 monthly); Business $50/user/mo annual"],
+          ["HeyGen", "AI avatar studio", "Flat tier", "Freemium", "$24/mo", "$29/mo", "Free $0; Creator $24/mo annual ($29 monthly); Pro $49/mo; Business $149/mo ($20/seat)"],
+          ["Pictory", "Text-to-video", "Flat tier", "Commercial", "$25/mo", "$29/mo", "Starter $25/mo ($210/yr promo noted on site, $29 monthly); Professional $35/$59; Team $119/$199"],
+          ["Fliki", "Text-to-video & voice", "Per creator", "Freemium", "$28/mo", "$28/mo", "Free $0; Standard $28/user/mo; Premium $88/user/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Seat Math: Per-Creator AI Editors & Text-to-Video Tools",
+      "paragraphs": [
+        "Four platforms bill strictly per creator seat: VEED.io, Descript, Kapwing, and Fliki. The table below calculates monthly run rates (with annualized spend in parentheses) on annual billing across 1, 3, 10, and 25 seats."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Annual Per-Seat Rate)",
+          "1 Seat",
+          "3 Seats",
+          "10 Seats",
+          "25 Seats"
+        ],
+        "rows": [
+          ["VEED.io Creator ($13/user/mo)", "$13 ($156/yr)", "$39 ($468/yr)", "$130 ($1,560/yr)", "$325 ($3,900/yr)"],
+          ["VEED.io Pro ($23/user/mo)", "$23 ($276/yr)", "$69 ($828/yr)", "$230 ($2,760/yr)", "$575 ($6,900/yr)"],
+          ["Descript Hobbyist ($16/person/mo)", "$16 ($192/yr)", "$48 ($576/yr)", "$160 ($1,920/yr)", "$400 ($4,800/yr)"],
+          ["Descript Creator ($24/person/mo)", "$24 ($288/yr)", "$72 ($864/yr)", "$240 ($2,880/yr)", "$600 ($7,200/yr)"],
+          ["Descript Business ($50/person/mo)", "$50 ($600/yr)", "$150 ($1,800/yr)", "$500 ($6,000/yr)", "$1,250 ($15,000/yr)"],
+          ["Kapwing Pro ($16/user/mo)", "$16 ($192/yr)", "$48 ($576/yr)", "$160 ($1,920/yr)", "$400 ($4,800/yr)"],
+          ["Kapwing Business ($50/user/mo)", "$50 ($600/yr)", "$150 ($1,800/yr)", "$500 ($6,000/yr)", "$1,250 ($15,000/yr)"],
+          ["Fliki Standard ($28/user/mo)", "$28 ($336/yr)", "$84 ($1,008/yr)", "$280 ($3,360/yr)", "$700 ($8,400/yr)"],
+          ["Fliki Premium ($88/user/mo)", "$88 ($1,056/yr)", "$264 ($3,168/yr)", "$880 ($10,560/yr)", "$2,200 ($26,400/yr)"]
+        ]
+      },
+      "bullets": [
+        "At 10 seats, moving from Descript Business ($6,000/yr) or Kapwing Business ($6,000/yr) to VEED.io Pro ($2,760/yr) saves $3,240/yr—compare feature needs like transcript workflows and brand kits before choosing.",
+        "Fliki carries the highest per-seat jump in this group: 10 Premium seats cost $880/mo ($10,560/yr) versus $280/mo ($3,360/yr) on Standard."
+      ]
+    },
+    {
+      "heading": "Annualized Cost Ladder: Flat-Tier Avatar, Clip & Caption Plans",
+      "paragraphs": [
+        "Five tools price primarily by flat account tier rather than multiplying every reviewer. Annual commitments deliver steep savings on Synthesia Pro, Pictory, and Submagic; note that Pictory's rate card shows both $25/mo annual ($300/yr list) and a $210/yr promo noted on site ($17.50/mo effective)."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Annual Monthly Rate",
+          "Annualized Total",
+          "Monthly Rate (If Listed)",
+          "Procurement Note"
+        ],
+        "rows": [
+          ["Synthesia Starter", "$14/mo", "$168/yr", "$19/mo", "Basic $0 available to test templates before upgrading."],
+          ["Synthesia Pro", "$44/mo", "$528/yr", "$89/mo", "Annual billing cuts the monthly rate by $45/mo (~50.6%)."],
+          ["HeyGen Creator", "$24/mo", "$288/yr", "$29/mo", "Free $0 tier available; compare minute allowances against Synthesia Starter."],
+          ["HeyGen Pro", "$49/mo", "$588/yr*", "Verify on site", "Annualized figure multiplies the listed $49/mo rate; confirm billing cycle at checkout."],
+          ["HeyGen Business", "$149/mo base", "$1,788/yr* + seats", "Verify on site", "Rate card notes $20/seat; confirm included base seats before multiplying headcount."],
+          ["Pictory Starter", "$25/mo ($210/yr promo)", "$300/yr list ($210 promo)", "$29/mo", "Site lists $25/mo annual alongside a $210/yr promo (~$17.50/mo effective)."],
+          ["Pictory Professional", "$35/mo", "$420/yr", "$59/mo", "Annual billing saves $24/mo versus $59 monthly."],
+          ["Pictory Team", "$119/mo", "$1,428/yr", "$199/mo", "Shared flat-tier team alternative to per-seat text-to-video plans."],
+          ["OpusClip Starter", "$14.50/mo", "$174/yr", "$15/mo", "Free $0 tier available; only $0.50/mo gap between annual and monthly."],
+          ["OpusClip Pro", "$29/mo", "$348/yr*", "Verify on site", "Annualized figure multiplies the listed $29/mo rate; confirm annual discount on checkout."],
+          ["Submagic Starter", "$12/mo", "$144/yr", "$19/mo", "Low-cost entry for short-form animated captions."],
+          ["Submagic Pro", "$23/mo", "$276/yr", "$39/mo", "Saves $16/mo versus monthly billing."],
+          ["Submagic Business", "$41/mo", "$492/yr", "$69/mo", "Saves $28/mo versus monthly billing."]
+        ]
+      }
+    },
+    {
+      "heading": "Credits & Minutes vs Seat Budgeting Guidance",
+      "paragraphs": [
+        "Most AI video surprises happen after purchase, when teams hit monthly generation-minute ceilings, transcription caps, or re-render charges while iterating on a script. Separate 'active editor seats' from 'generation quota' before signing an annual plan."
+      ],
+      "bullets": [
+        "Factor in re-render waste (typically 2x–3x final runtime): A 5-minute finished avatar training video often consumes 10–15 minutes of generation quota after script edits, pacing tweaks, and pronunciation fixes.",
+        "Buy seats for editors, pool accounts for occasional generators: Assign Descript, VEED.io, or Kapwing seats only to people who edit every week. Let subject-matter experts submit scripts in docs while 1–2 operators run Synthesia, HeyGen, or Pictory renders.",
+        "Watch monthly-vs-annual flexibility: OpusClip Starter ($14.50 annual vs $15 monthly) and Fliki Standard ($28 both ways) carry minimal annual discount—start monthly for 1–2 sprints until output volume stabilizes.",
+        "Lock annual only when savings exceed 30%: Synthesia Pro ($44 vs $89 monthly), VEED.io Creator ($13 vs $26 monthly), Pictory Professional ($35 vs $59 monthly), and Submagic Pro ($23 vs $39 monthly) reward annual commitments once workflows prove steady.",
+        "Document likeness and voice consent separately: Public rate cards cover software access only. Obtain written talent authorization before cloning a spokesperson's face or voice in any AI avatar tool."
+      ]
+    },
+    {
+      "heading": "Worked Combined Team Budgets (Annual Billing)",
+      "paragraphs": [
+        "The scenarios below illustrate realistic tool pairings across solo creators, 2-creator clip teams, 4-creator training groups, and 10-creator marketing departments."
+      ],
+      "table": {
+        "headers": [
+          "Team Scenario",
+          "Editor / Tool A",
+          "Avatar / Clip Tool B",
+          "Est. Monthly",
+          "Est. Annual"
+        ],
+        "rows": [
+          ["Solo short-form creator", "OpusClip Starter ($14.50/mo)", "Submagic Starter ($12/mo)", "$26.50/mo", "$318/yr"],
+          ["2-creator webinar repurposing", "Descript Creator x2 ($48/mo)", "OpusClip Pro ($29/mo) + Submagic Pro ($23/mo)", "$100.00/mo", "$1,200/yr"],
+          ["4-creator AI training team (lean)", "VEED.io Pro x4 ($92/mo)", "Synthesia Pro ($44/mo)", "$136.00/mo", "$1,632/yr"],
+          ["4-creator AI training team (premium)", "Descript Business x4 ($200/mo)", "HeyGen Pro ($49/mo)", "$249.00/mo", "$2,988/yr"],
+          ["10-creator marketing (flat pool vs per-seat)", "Pictory Team ($119/mo)", "HeyGen Business ($149/mo base + check seat fee)", "$268/mo base+", "$3,216/yr base+"],
+          ["10-creator marketing (all per-seat Fliki)", "Fliki Standard x10 ($280/mo)", "None", "$280.00/mo", "$3,360/yr"]
+        ]
+      },
+      "bullets": [
+        "Open-source editing & motion options in ReelBittern's clean-SPDX active catalog can reduce seat spend when local compute is acceptable: mifi/lossless-cut (GPL-2.0, 47,549 stars), motion-canvas/motion-canvas (MIT, 21,642 stars), mltframework/shotcut (GPL-3.0, 16,050 stars), Const-me/Whisper (MPL-2.0, 10,722 stars), and olive-editor/olive (GPL-3.0, 9,178 stars)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do Synthesia ($14/$44) and HeyGen ($24/$49/$149) compare on annual cost?",
+      "a": "Synthesia Starter starts at $14/mo annual ($168/yr, $19 monthly) and Pro is $44/mo annual ($528/yr, $89 monthly). HeyGen Creator starts at $24/mo annual ($288/yr, $29 monthly), Pro is $49/mo, and Business is $149/mo ($20/seat noted). Compare actual avatar-minute quotas per tier before deciding, since re-renders count against allowances."
+    },
+    {
+      "q": "What is the Pictory $210/yr promo mentioned next to $25/mo annual?",
+      "a": "Pictory's verified 2026 Starter rate card lists $25/mo billed annually ($300/yr at list rate) and $29/mo billed monthly, while also displaying a $210/yr promo on the pricing page ($17.50/mo effective). Confirm whether the promo applies to renewals before committing long term."
+    },
+    {
+      "q": "Should a 10-person team buy OpusClip and Submagic separately or pay per seat in Descript or VEED.io?",
+      "a": "Because OpusClip ($14.50 Starter / $29 Pro) and Submagic ($12 Starter / $23 Pro / $41 Business) use flat-tier pricing, pooling 1–2 operators on those tools is often far cheaper than buying 10 editor seats in Descript Business ($500/mo annual) or Kapwing Business ($500/mo annual). Reserve editor seats for staff who cut timelines every week."
+    },
+    {
+      "q": "Do AI avatar subscription fees include likeness or voice-cloning authorization?",
+      "a": "No. Software pricing covers platform access only. This guide is NOT copyright clearance, broadcast compliance review, or synthetic-media likeness authorization; secure documented consent before generating any person's voice or likeness."
+    }
+  ],
+  "sources": [
+    { "label": "Descript Pricing", "url": "https://www.descript.com/pricing" },
+    { "label": "Fliki Pricing", "url": "https://fliki.ai/pricing" },
+    { "label": "HeyGen Pricing", "url": "https://www.heygen.com/pricing" },
+    { "label": "Kapwing Pricing", "url": "https://www.kapwing.com/pricing" },
+    { "label": "OpusClip Pricing", "url": "https://www.opus.pro/pricing" },
+    { "label": "Pictory Pricing", "url": "https://pictory.ai/pricing" },
+    { "label": "Submagic Pricing", "url": "https://www.submagic.co/pricing" },
+    { "label": "Synthesia Pricing", "url": "https://www.synthesia.io/pricing" },
+    { "label": "VEED.io Pricing", "url": "https://www.veed.io/pricing" }
+  ]
+}

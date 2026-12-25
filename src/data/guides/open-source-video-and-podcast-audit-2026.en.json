@@ -1,0 +1,160 @@
+{
+  "slug": "open-source-video-and-podcast-audit-2026",
+  "title": "Open-Source Video & Podcast Software SPDX Audit (2026)",
+  "subtitle": "Audit of 14 active clean-SPDX GitHub repositories totaling 314,220 stars (0 archived), plus 6 excluded NOASSERTION repositories kept out of the oss catalog tier.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational SPDX metadata reference only (verified 2026-12-25). This audit is NOT legal advice, license counsel, copyright clearance, broadcast compliance review, or synthetic-media likeness authorization. Always read each repository's full LICENSE file(s), dependency notices, and codec terms with qualified legal counsel before commercial deployment or redistribution. Zero piracy or copyright-downloader tools are listed.",
+  "sections": [
+    {
+      "heading": "Audit Summary & Clean-SPDX Inclusion Rules",
+      "paragraphs": [
+        "ReelBittern tracks 174 video, audio, podcast, and streaming platforms as of 2026-12-25: 20 commercial, 16 freemium, 14 clean-SPDX active open-source projects, and 124 quote-only vendors.",
+        "To enter ReelBittern's oss tier, a GitHub repository must satisfy two strict automated checks: it must be non-archived (active) and GitHub's SPDX metadata check must return a single recognized license identifier rather than NOASSERTION. All 14 qualifying repositories total exactly 314,220 combined GitHub stars, with 0 archived.",
+        "During the same audit pass, 6 widely used media repositories returned NOASSERTION from GitHub SPDX detection. Those 6 projects are intentionally excluded from the oss tier and from the 314,220 star sum, and are listed separately below purely for procurement transparency."
+      ],
+      "bullets": [
+        "Qualifying clean-SPDX repositories: 14 active projects, 314,220 combined GitHub stars, 0 archived.",
+        "SPDX license mix (14 repos): GPL-3.0 (4), AGPL-3.0 (4), GPL-2.0 (2), MIT (2), MS-PL (1), MPL-2.0 (1).",
+        "Excluded NOASSERTION repositories probed in this audit: 6 projects (listed in a separate audit table below; excluded from oss counts and star totals)."
+      ]
+    },
+    {
+      "heading": "All 14 Active Clean-SPDX Repositories (314,220 Combined Stars)",
+      "paragraphs": [
+        "The table below lists every single active clean-SPDX repository included in ReelBittern's oss tier as of 2026-12-25, sorted by GitHub star count. Star counts, SPDX identifiers, pushed dates, and active statuses match the verified audit snapshot verbatim."
+      ],
+      "table": {
+        "headers": ["Repository", "Catalog Slug", "Category", "SPDX License", "Stars", "Last Pushed", "Status"],
+        "rows": [
+          ["obsproject/obs-studio", "obs-studio-oss", "streaming-studios", "GPL-2.0", "81,660", "2026-12-24", "active"],
+          ["mifi/lossless-cut", "losslesscut-oss", "ai-video-creation", "GPL-2.0", "47,549", "2026-12-16", "active"],
+          ["ShareX/ShareX", "sharex-oss", "screen-recording", "GPL-3.0", "42,660", "2026-12-25", "active"],
+          ["NickeManarin/ScreenToGif", "screentogif-oss", "screen-recording", "MS-PL", "28,116", "2026-12-21", "active"],
+          ["motion-canvas/motion-canvas", "motion-canvas-oss", "ai-video-creation", "MIT", "21,642", "2026-07-02", "active"],
+          ["alyssaxuu/screenity", "screenity-oss", "screen-recording", "GPL-3.0", "19,124", "2026-12-24", "active"],
+          ["mltframework/shotcut", "shotcut-oss", "ai-video-creation", "GPL-3.0", "16,050", "2026-12-22", "active"],
+          ["Chocobozzz/PeerTube", "peertube-oss", "video-hosting", "AGPL-3.0", "15,478", "2026-12-22", "active"],
+          ["owncast/owncast", "owncast-oss", "streaming-studios", "MIT", "11,779", "2026-12-23", "active"],
+          ["Const-me/Whisper", "whisper-ui-oss", "video-hosting", "MPL-2.0", "10,722", "2026-09-22", "active"],
+          ["olive-editor/olive", "olive-oss", "ai-video-creation", "GPL-3.0", "9,178", "2024-12-05", "active"],
+          ["mediacms-io/mediacms", "mediacms-oss", "video-hosting", "AGPL-3.0", "5,219", "2026-12-24", "active"],
+          ["AzuraCast/AzuraCast", "azuracast-oss", "podcast-production", "AGPL-3.0", "4,157", "2026-12-24", "active"],
+          ["ad-aures/castopod", "castopod-oss", "podcast-production", "AGPL-3.0", "886", "2026-12-18", "active"]
+        ]
+      },
+      "bullets": [
+        "Combined GitHub stars across all 14 clean-SPDX active repositories: 314,220 (0 archived).",
+        "Commit recency watch item: 13 of 14 repositories show pushes in 2026 (2026-07-02 through 2026-12-25). olive-editor/olive remains non-archived (active) but its last pushed date is 2024-12-05, so buyers should verify maintenance velocity before selecting it for long-term editing workflows."
+      ]
+    },
+    {
+      "heading": "SPDX License Breakdown & High-Level Procurement Notes",
+      "paragraphs": [
+        "License obligations vary meaningfully when software is used internally, redistributed inside commercial apps, or modified and served over a network. The summary below groups the 14 clean-SPDX repositories by detected license family."
+      ],
+      "table": {
+        "headers": ["SPDX License", "Repo Count", "Repositories", "General Procurement Note (Non-Legal Summary)"],
+        "rows": [
+          ["GPL-3.0", "4", "ShareX/ShareX, alyssaxuu/screenity, mltframework/shotcut, olive-editor/olive", "Strong copyleft on distributed derivatives; legal review required before bundling into proprietary software."],
+          ["AGPL-3.0", "4", "Chocobozzz/PeerTube, mediacms-io/mediacms, AzuraCast/AzuraCast, ad-aures/castopod", "Strong network copyleft; modified server software offered to users over a network generally triggers source-offer duties."],
+          ["GPL-2.0", "2", "obsproject/obs-studio, mifi/lossless-cut", "Strong copyleft on redistributed binaries and combined derivative works; check version compatibility."],
+          ["MIT", "2", "motion-canvas/motion-canvas, owncast/owncast", "Permissive license with copyright and license-notice retention obligations."],
+          ["MS-PL", "1", "NickeManarin/ScreenToGif", "Microsoft Public License; permissive for source and binaries with notice preservation, subject to review if relicensing."],
+          ["MPL-2.0", "1", "Const-me/Whisper", "File-level weak copyleft; changes to existing MPL-licensed files generally stay under MPL-2.0."]
+        ]
+      }
+    },
+    {
+      "heading": "6 Excluded NOASSERTION Repositories (Audit Mention Only)",
+      "paragraphs": [
+        "During the 2026-12-25 probe, the 6 prominent open-source/source-available media repositories below returned NOASSERTION from GitHub's SPDX license classifier. None of them are included in ReelBittern's 14-repo oss tier or the 314,220 combined star count.",
+        "Why does GitHub report NOASSERTION? GitHub's automated detector outputs NOASSERTION whenever it cannot map a repository's LICENSE file(s) unambiguously to a single standard SPDX identifier. Common triggers include custom or commercial license terms, mixed multi-component licenses, added exceptions, or non-standard LICENSE formatting.",
+        "Exclusion from the clean-SPDX tier does NOT mean these tools are unsafe or prohibited for business use. It simply means automated SPDX metadata alone is insufficient to classify their terms; legal and procurement teams should read each repository's LICENSE files directly before commercial use or redistribution."
+      ],
+      "table": {
+        "headers": ["Repository", "GitHub SPDX", "Stars", "Last Pushed", "Catalog Status"],
+        "rows": [
+          ["remotion-dev/remotion", "NOASSERTION", "81,428", "2026-12-25", "Excluded from oss tier"],
+          ["FFmpeg/FFmpeg", "NOASSERTION", "70,400", "2026-12-25", "Excluded from oss tier"],
+          ["CapSoftware/Cap", "NOASSERTION", "27,093", "2026-12-25", "Excluded from oss tier"],
+          ["HandBrake/HandBrake", "NOASSERTION", "25,547", "2026-12-24", "Excluded from oss tier"],
+          ["audacity/audacity", "NOASSERTION", "19,452", "2026-12-25", "Excluded from oss tier"],
+          ["OpenShot/openshot-qt", "NOASSERTION", "6,978", "2026-12-25", "Excluded from oss tier"]
+        ]
+      }
+    },
+    {
+      "heading": "Category Coverage Across the 14 Clean-SPDX Tools",
+      "paragraphs": [
+        "Every one of ReelBittern's 5 media categories includes at least 2 active clean-SPDX open-source repositories, giving buyers a self-hosted or local-desktop alternative alongside commercial SaaS platforms."
+      ],
+      "table": {
+        "headers": ["Category", "Clean-SPDX OSS Count", "Included Repositories", "Category Total (All Models)"],
+        "rows": [
+          ["ai-video-creation", "4", "mifi/lossless-cut, motion-canvas/motion-canvas, mltframework/shotcut, olive-editor/olive", "37"],
+          ["screen-recording", "3", "ShareX/ShareX, NickeManarin/ScreenToGif, alyssaxuu/screenity", "38"],
+          ["video-hosting", "3", "Chocobozzz/PeerTube, Const-me/Whisper, mediacms-io/mediacms", "34"],
+          ["streaming-studios", "2", "obsproject/obs-studio, owncast/owncast", "34"],
+          ["podcast-production", "2", "AzuraCast/AzuraCast, ad-aures/castopod", "31"]
+        ]
+      }
+    },
+    {
+      "heading": "Legal, Security & Maintenance Verification Checklist",
+      "paragraphs": [
+        "Clean SPDX metadata at the top level of a GitHub repository is a starting screen, not final procurement approval. Complete these checks before deploying any listed tool in production."
+      ],
+      "bullets": [
+        "Inspect transitive dependencies & bundled codecs: Top-level SPDX tags do not capture every linked library, encoder, font, or model weight included in compiled releases.",
+        "Confirm AGPL-3.0 obligations on modified web services: Teams customizing PeerTube, MediaCMS, AzuraCast, or Castopod for external or SaaS-style access should confirm source-availability obligations with legal counsel.",
+        "Verify maintenance velocity: Prioritize actively updated repositories (11 of the 14 repos saw pushes in December 2026) and perform extra review on slower-moving projects such as olive-editor/olive (2024-12-05) and motion-canvas/motion-canvas (2026-07-02).",
+        "Separate content rights from software licenses: Open-source software licenses never grant copyright clearance, broadcast compliance approval, or synthetic-media likeness authorization for recorded content."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why are remotion-dev/remotion, FFmpeg/FFmpeg, CapSoftware/Cap, HandBrake/HandBrake, audacity/audacity, and OpenShot/openshot-qt excluded from the oss tier?",
+      "a": "All 6 returned NOASSERTION from GitHub's automated SPDX license classifier during the 2026-12-25 audit. ReelBittern restricts its oss tier and 314,220 combined star figure strictly to non-archived repositories reporting a recognized, unambiguous GitHub SPDX license identifier."
+    },
+    {
+      "q": "Does NOASSERTION mean a repository cannot be used commercially?",
+      "a": "No. NOASSERTION means GitHub's automated parser could not match the repository's LICENSE file(s) to a single standard SPDX ID — often due to custom terms, dual or mixed licenses, special exceptions, or non-standard text formatting. It signals that human legal counsel must inspect the repository's actual license text directly."
+    },
+    {
+      "q": "How many clean-SPDX repositories and stars are included in the 2026 audit?",
+      "a": "Exactly 14 active, non-archived repositories (0 archived) totaling 314,220 combined GitHub stars as of 2026-12-25. None of the 6 NOASSERTION repositories are added to that count or star sum."
+    },
+    {
+      "q": "Why is olive-editor/olive still counted as active if its last push was 2024-12-05?",
+      "a": "Active status reflects GitHub's archived flag (archived: false). Because olive-editor/olive is not archived and carries a clean GPL-3.0 SPDX identifier, it passes ReelBittern's catalog rule while carrying an explicit note flagging its 2024-12-05 pushed date for maintenance due diligence."
+    },
+    {
+      "q": "Does this SPDX audit replace legal or license review?",
+      "a": "No. This document is an informational metadata snapshot verified on 2026-12-25. It does NOT provide legal advice, license counsel, copyright clearance, broadcast compliance review, or synthetic-media likeness authorization."
+    }
+  ],
+  "sources": [
+    { "label": "obsproject/obs-studio (GPL-2.0)", "url": "https://github.com/obsproject/obs-studio" },
+    { "label": "mifi/lossless-cut (GPL-2.0)", "url": "https://github.com/mifi/lossless-cut" },
+    { "label": "ShareX/ShareX (GPL-3.0)", "url": "https://github.com/ShareX/ShareX" },
+    { "label": "NickeManarin/ScreenToGif (MS-PL)", "url": "https://github.com/NickeManarin/ScreenToGif" },
+    { "label": "motion-canvas/motion-canvas (MIT)", "url": "https://github.com/motion-canvas/motion-canvas" },
+    { "label": "alyssaxuu/screenity (GPL-3.0)", "url": "https://github.com/alyssaxuu/screenity" },
+    { "label": "mltframework/shotcut (GPL-3.0)", "url": "https://github.com/mltframework/shotcut" },
+    { "label": "Chocobozzz/PeerTube (AGPL-3.0)", "url": "https://github.com/Chocobozzz/PeerTube" },
+    { "label": "owncast/owncast (MIT)", "url": "https://github.com/owncast/owncast" },
+    { "label": "Const-me/Whisper (MPL-2.0)", "url": "https://github.com/Const-me/Whisper" },
+    { "label": "olive-editor/olive (GPL-3.0)", "url": "https://github.com/olive-editor/olive" },
+    { "label": "mediacms-io/mediacms (AGPL-3.0)", "url": "https://github.com/mediacms-io/mediacms" },
+    { "label": "AzuraCast/AzuraCast (AGPL-3.0)", "url": "https://github.com/AzuraCast/AzuraCast" },
+    { "label": "ad-aures/castopod (AGPL-3.0)", "url": "https://github.com/ad-aures/castopod" },
+    { "label": "remotion-dev/remotion (Excluded NOASSERTION reference)", "url": "https://github.com/remotion-dev/remotion" },
+    { "label": "FFmpeg/FFmpeg (Excluded NOASSERTION reference)", "url": "https://github.com/FFmpeg/FFmpeg" },
+    { "label": "CapSoftware/Cap (Excluded NOASSERTION reference)", "url": "https://github.com/CapSoftware/Cap" },
+    { "label": "HandBrake/HandBrake (Excluded NOASSERTION reference)", "url": "https://github.com/HandBrake/HandBrake" },
+    { "label": "audacity/audacity (Excluded NOASSERTION reference)", "url": "https://github.com/audacity/audacity" },
+    { "label": "OpenShot/openshot-qt (Excluded NOASSERTION reference)", "url": "https://github.com/OpenShot/openshot-qt" },
+    { "label": "ReelBittern Directory", "url": "https://reelbittern.windseed.app" }
+  ]
+}

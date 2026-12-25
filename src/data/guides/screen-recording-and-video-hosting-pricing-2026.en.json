@@ -1,0 +1,210 @@
+{
+  "slug": "screen-recording-and-video-hosting-pricing-2026",
+  "title": "2026 Screen Recording & Business Video Hosting Pricing Guide",
+  "subtitle": "Annual vs monthly USD rate cards, creator-seat math (1, 3, 10, 25, and 100 seats), and bandwidth cost comparisons across 15 verified platforms.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing and SPDX reference only. This guide is NOT copyright clearance, broadcast compliance review, or synthetic-media likeness authorization. ReelBittern does not list piracy or copyright-downloader tools. Published USD rates were verified on 2026-12-25; confirm current tier caps, seat minimums, and local taxes directly on vendor checkout pages.",
+  "sections": [
+    {
+      "heading": "Executive Summary & Market Snapshot",
+      "paragraphs": [
+        "ReelBittern tracks 174 video and podcast platforms verified on 2026-12-25, including 38 screen-recording tools and 34 business video hosts. Across the full catalog, 50 tools publish USD rate cards or clean-SPDX open-source licenses (20 commercial, 16 freemium, 14 active clean-SPDX OSS) while 124 are quote-based.",
+        "This guide covers the 9 screen recorders and 6 video hosts with verified public 2026 USD pricing. The biggest budget lever is billing shape: per-creator recorders grow linearly with headcount, while flat-tier hosts and usage-based CDNs scale by storage, delivery volume, or feature tier."
+      ],
+      "bullets": [
+        "Entry per-seat async recording ranges from $3/mo annual (ScreenPal Solo Deluxe) and $9.95/user/mo (Zight Pro) up to $32/user/mo (Claap Growth) and $60/user/mo (Claap Business).",
+        "Loom sets the enterprise benchmark at $18/user/mo (Business) and $24/user/mo (Business+AI) billed annually; at 100 seats that equals $21,600/yr or $28,800/yr.",
+        "Business hosting splits cleanly between flat marketing tiers (Vimeo $9–$71/mo, SproutVideo $12–$195/mo, Spotlightr $13–$163/mo, Dacast $29–$165/mo, Wistia $79–$329/mo) and metered CDN billing (Bunny Stream $1/mo minimum, $0.01/GB storage, $0.01–$0.02/GB delivery)."
+      ]
+    },
+    {
+      "heading": "Screen Recording Rate Cards (9 Verified Tools)",
+      "paragraphs": [
+        "Screen-recording vendors split into two billing models: per-creator seats (Loom, Tella, Claap, Zight, ScreenPal, Jumpshare) and flat-tier subscriptions (Screen Studio, Sendspark, Vmaker). Always distinguish internal async messaging tools from polished product-demo recorders and sales-personalization tools before locking an annual contract."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Access",
+          "Entry Paid (Annual)",
+          "Entry Paid (Monthly)",
+          "Key Verified Tiers & Limits"
+        ],
+        "rows": [
+          ["ScreenPal", "Per creator", "Freemium", "$3/mo", "$4/mo", "Free $0; Solo Deluxe $3/mo annual ($4 monthly); Team $7.50-$8/user/mo"],
+          ["Screen Studio", "Flat tier", "Commercial", "$9/mo", "$29/mo", "macOS recorder at $9/mo billed annually ($29 billed monthly)"],
+          ["Zight", "Per creator", "Freemium", "$9.95/mo", "$12/mo", "Free $0; Pro $9.95/user/mo annual ($12 monthly); Team $14-$18"],
+          ["Jumpshare", "Per creator", "Commercial", "$12/mo", "$16/mo", "Business $12/user/mo billed annually ($16/user/mo monthly)"],
+          ["Tella", "Per creator", "Commercial", "$16/mo", "$24/mo", "Pro $16/user/mo annual ($24 monthly) with custom branding and 4K export"],
+          ["Loom", "Per creator", "Freemium", "$18/mo", "$21.69/mo", "Starter $0 (25 videos, 5 min); Business $18/user/mo; Business+AI $24/user/mo (annual saves up to 17%)"],
+          ["Vmaker", "Flat tier", "Freemium", "$18/mo", "$24/mo", "Free $0; Starter $18/mo ($216/yr, $24 monthly); Team $25-$39/mo"],
+          ["Claap", "Per creator", "Freemium", "$32/mo", "$40/mo", "Free $0; Growth $32/user/mo annual ($40 monthly); Business $60/$75"],
+          ["Sendspark", "Flat tier", "Commercial", "$39/mo", "$49/mo", "Solo $39/mo ($468/yr, $49 monthly); Plus $69/$99; Scale $299/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Creator-Seat Math: Per-Seat Recorders (1, 3, 10, 25, and 100 Seats)",
+      "paragraphs": [
+        "The table below models monthly run rates (with annualized totals in parentheses) on annual billing across 1, 3, 10, 25, and 100 creator seats. ScreenPal uses Solo Deluxe ($3/mo) for 1 seat and its Team tier ($7.50–$8/user/mo) for multi-seat rows. Loom's monthly billing figure ($21.69/user/mo) is also included for comparison against the $18/user/mo annual Business plan (about 17% lower)."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Annual Rate Unless Noted)",
+          "1 Creator",
+          "3 Creators",
+          "10 Creators",
+          "25 Creators",
+          "100 Creators"
+        ],
+        "rows": [
+          ["ScreenPal (Solo $3; Team $7.50–$8)", "$3.00 ($36/yr)", "$22.50–$24.00 ($270–$288/yr)", "$75.00–$80.00 ($900–$960/yr)", "$187.50–$200.00 ($2,250–$2,400/yr)", "$750.00–$800.00 ($9,000–$9,600/yr)"],
+          ["Zight Pro ($9.95/user/mo)", "$9.95 ($119.40/yr)", "$29.85 ($358.20/yr)", "$99.50 ($1,194/yr)", "$248.75 ($2,985/yr)", "$995.00 ($11,940/yr)"],
+          ["Jumpshare Business ($12/user/mo)", "$12.00 ($144/yr)", "$36.00 ($432/yr)", "$120.00 ($1,440/yr)", "$300.00 ($3,600/yr)", "$1,200.00 ($14,400/yr)"],
+          ["Tella Pro ($16/user/mo)", "$16.00 ($192/yr)", "$48.00 ($576/yr)", "$160.00 ($1,920/yr)", "$400.00 ($4,800/yr)", "$1,600.00 ($19,200/yr)"],
+          ["Loom Business ($18/user/mo annual)", "$18.00 ($216/yr)", "$54.00 ($648/yr)", "$180.00 ($2,160/yr)", "$450.00 ($5,400/yr)", "$1,800.00 ($21,600/yr)"],
+          ["Loom Business ($21.69/user/mo monthly)", "$21.69 ($260.28/yr)", "$65.07 ($780.84/yr)", "$216.90 ($2,602.80/yr)", "$542.25 ($6,507/yr)", "$2,169.00 ($26,028/yr)"],
+          ["Loom Business+AI ($24/user/mo)", "$24.00 ($288/yr)", "$72.00 ($864/yr)", "$240.00 ($2,880/yr)", "$600.00 ($7,200/yr)", "$2,400.00 ($28,800/yr)"],
+          ["Claap Growth ($32/user/mo)", "$32.00 ($384/yr)", "$96.00 ($1,152/yr)", "$320.00 ($3,840/yr)", "$800.00 ($9,600/yr)", "$3,200.00 ($38,400/yr)"],
+          ["Claap Business ($60/user/mo)", "$60.00 ($720/yr)", "$180.00 ($2,160/yr)", "$600.00 ($7,200/yr)", "$1,500.00 ($18,000/yr)", "$6,000.00 ($72,000/yr)"]
+        ]
+      },
+      "bullets": [
+        "At 25 creators, upgrading from Loom Business ($450/mo) to Business+AI ($600/mo) adds $150/mo ($1,800/yr). At the 100-user benchmark, that gap widens to $600/mo ($7,200/yr).",
+        "Switching a 25-creator team from Loom Business ($5,400/yr) to Jumpshare Business ($3,600/yr) or Zight Pro ($2,985/yr) frees $1,800–$2,415/yr, which can fund a dedicated video host.",
+        "Assign paid recorder seats only to active video creators; check whether viewers and commenters remain free before purchasing licenses for the entire company."
+      ]
+    },
+    {
+      "heading": "Flat-Tier Screen Recorders: Multi-Creator Scaling Notes",
+      "paragraphs": [
+        "Three verified screen recorders list flat-tier entry pricing rather than simple per-creator rates. Do not multiply flat tier prices blindly without confirming how many seats or devices each license includes."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Entry Plan",
+          "Higher Tier Options",
+          "1 Creator (Annual)",
+          "Multi-Creator Procurement Note"
+        ],
+        "rows": [
+          ["Screen Studio", "$9/mo annual ($29 monthly)", "macOS Annual Subscription", "$9/mo ($108/yr)", "Flat macOS license; if buying 1 license per Mac, illustrative cost is $27/mo (3), $90/mo (10), $225/mo (25). Confirm device limits at checkout."],
+          ["Vmaker", "Starter $18/mo annual ($24 monthly)", "Team $25–$39/mo", "$18/mo ($216/yr)", "Free $0 option available; teams move to Team ($25–$39/mo, or $300–$468/yr if billed annually) and verify seat caps."],
+          ["Sendspark", "Solo $39/mo annual ($49 monthly)", "Plus $69/$99; Scale $299/mo", "$39/mo ($468/yr)", "Built for personalized video outreach. Multi-user teams typically step up to Plus ($69/mo annual, $99 monthly) or Scale ($299/mo)."]
+        ]
+      }
+    },
+    {
+      "heading": "Business Video Hosting Rate Cards (6 Verified Platforms)",
+      "paragraphs": [
+        "All 6 verified public-rate video hosts use flat-tier account pricing or usage-based billing rather than charging for every internal viewer. Buyers should evaluate storage caps, monthly CDN delivery, embedded player branding, and analytics requirements."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Access",
+          "Entry Paid (Annual)",
+          "Entry Paid (Monthly)",
+          "Annualized Entry",
+          "Full Verified Tier Ladder"
+        ],
+        "rows": [
+          ["Bunny Stream", "Commercial", "$1/mo min", "$1/mo min", "$12/yr min", "$1/mo account minimum; $0.01/GB storage and $0.01-$0.02/GB CDN delivery"],
+          ["Vimeo", "Freemium", "$9/mo", "$12/mo", "$108/yr", "Free $0; Creator $9/mo annual ($12 monthly); Core $24.50/$25; Pro $71/$75"],
+          ["SproutVideo", "Commercial", "$12/mo", "$15/mo", "$144/yr", "Seed $12/mo annual ($15 monthly); Sprout $35/$45; Tree $72/$95; Forest $195/$295"],
+          ["Spotlightr", "Commercial", "$13/mo", "$15/mo", "$156/yr", "Spark $13/mo annual ($15 monthly); Aurora $21/$25; Polaris $55/$65; Galaxy $163/$195"],
+          ["Dacast", "Commercial", "$29/mo", "$39/mo", "$348/yr", "Starter $29/mo annual ($39 monthly); Event $63/mo; Scale $165/$199"],
+          ["Wistia", "Freemium", "$79/mo", "$99/mo", "$948/yr", "Free $0; Business $79/mo annual (250 GB+, 3+ users); Signals $329/mo annual"]
+        ]
+      },
+      "bullets": [
+        "Annualized mid and upper tiers: Vimeo Core $294/yr, Pro $852/yr; SproutVideo Sprout $420/yr, Tree $864/yr, Forest $2,340/yr.",
+        "Spotlightr annualized tiers: Aurora $252/yr, Polaris $660/yr, Galaxy $1,956/yr. Dacast Event is $756/yr and Scale is $1,980/yr.",
+        "Wistia Signals ($329/mo annual = $3,948/yr) targets larger marketing teams that need deeper engagement data beyond Business ($79/mo, 250 GB+, 3+ users)."
+      ]
+    },
+    {
+      "heading": "Metered CDN vs Flat-Tier Hosting Math (Bunny Stream Examples)",
+      "paragraphs": [
+        "Usage-based Bunny Stream removes seat and tier jumps, charging $0.01/GB for storage and $0.01–$0.02/GB for CDN delivery with a $1/mo minimum. The worked examples below assume decimal units (1 TB = 1,000 GB) so engineering and marketing teams can compare metered bills against flat-tier hosts."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Footprint",
+          "Storage ($0.01/GB)",
+          "Delivery ($0.01–$0.02/GB)",
+          "Est. Monthly Total",
+          "Est. Annual Total",
+          "Flat-Tier Benchmark"
+        ],
+        "rows": [
+          ["100 GB stored + 1,000 GB delivered", "$1.00", "$10.00–$20.00", "$11.00–$21.00", "$132–$252/yr", "SproutVideo Seed ($144/yr) or Spotlightr Aurora ($252/yr)"],
+          ["500 GB stored + 5,000 GB delivered", "$5.00", "$50.00–$100.00", "$55.00–$105.00", "$660–$1,260/yr", "SproutVideo Tree ($864/yr) or Wistia Business ($948/yr)"],
+          ["1,000 GB stored + 10,000 GB delivered", "$10.00", "$100.00–$200.00", "$110.00–$210.00", "$1,320–$2,520/yr", "Spotlightr Galaxy ($1,956/yr) or SproutVideo Forest ($2,340/yr)"]
+        ]
+      }
+    },
+    {
+      "heading": "Recommended Combined Stack Budgets (Annual Billing)",
+      "paragraphs": [
+        "Most teams pair a lightweight screen recorder for day-to-day capture with a dedicated video host for customer-facing pages. Combining tools often beats paying for a single suite at every seat."
+      ],
+      "table": {
+        "headers": [
+          "Team Scenario",
+          "Recorder Cost",
+          "Hosting Cost",
+          "Combined Monthly",
+          "Combined Annual"
+        ],
+        "rows": [
+          ["Lean 3-creator team", "Zight Pro x3 = $29.85/mo", "SproutVideo Seed = $12.00/mo", "$41.85/mo", "$502.20/yr"],
+          ["Product marketing (3 creators)", "Tella Pro x3 = $48.00/mo", "Wistia Business = $79.00/mo", "$127.00/mo", "$1,524.00/yr"],
+          ["Scaling 10-creator CS/sales", "Loom Business x10 = $180.00/mo", "Bunny Stream (500 GB / 5,000 GB) = $55–$105/mo", "$235–$285/mo", "$2,820–$3,420/yr"],
+          ["25-creator org + marketing hub", "Loom Business+AI x25 = $600.00/mo", "Wistia Signals = $329.00/mo", "$929.00/mo", "$11,148.00/yr"]
+        ]
+      },
+      "bullets": [
+        "Teams evaluating $0 software licenses can review clean-SPDX active open-source alternatives in ReelBittern's catalog: ShareX/ShareX (GPL-3.0, 42,660 stars), alyssaxuu/screenity (GPL-3.0, 19,124 stars), Chocobozzz/PeerTube (AGPL-3.0, 15,478 stars), and mediacms-io/mediacms (AGPL-3.0, 5,219 stars).",
+        "Self-hosted video platforms eliminate per-seat SaaS fees, but buyers must still budget for storage, bandwidth, backups, security patching, and engineering time."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Loom cost for 100 users on annual billing?",
+      "a": "At verified 2026 annual rates, Loom Business ($18/user/mo) equals $1,800/mo ($21,600/yr) for 100 creator seats. Loom Business+AI ($24/user/mo) equals $2,400/mo ($28,800/yr). Monthly Business billing is listed at $21.69/user/mo ($2,169/mo for 100 seats)."
+    },
+    {
+      "q": "Which screen recorders use flat-tier pricing instead of charging every seat?",
+      "a": "Screen Studio ($9/mo annual, $29 monthly), Vmaker (Starter $18/mo annual, $24 monthly; Team $25–$39/mo), and Sendspark (Solo $39/mo annual, $49 monthly; Plus $69/$99; Scale $299/mo) are cataloged as flat-tier plans. Verify device or seat limits at checkout before deploying to large teams."
+    },
+    {
+      "q": "When is Bunny Stream cheaper than Wistia or SproutVideo?",
+      "a": "Bunny Stream charges a $1/mo minimum, $0.01/GB storage, and $0.01–$0.02/GB CDN delivery. At 100 GB stored plus 1,000 GB delivered, it totals $11–$21/mo ($132–$252/yr), well below Wistia Business ($79/mo annual, $948/yr). Above roughly 5,000 GB/mo of delivery, flat-tier packages like SproutVideo Tree ($72/mo annual) become competitive on predictable budgeting."
+    },
+    {
+      "q": "Does this guide cover copyright clearance or video downloader tools?",
+      "a": "No. This is an informational USD pricing comparison verified on 2026-12-25. It does not constitute copyright clearance, broadcast compliance review, or synthetic-media likeness authorization, and ReelBittern does not list piracy or copyright-downloader utilities."
+    }
+  ],
+  "sources": [
+    { "label": "Claap Pricing", "url": "https://www.claap.io/pricing" },
+    { "label": "Jumpshare Pricing", "url": "https://jumpshare.com/pricing" },
+    { "label": "Loom Pricing", "url": "https://www.loom.com/pricing" },
+    { "label": "Screen Studio Pricing", "url": "https://screen.studio/pricing" },
+    { "label": "ScreenPal Plans", "url": "https://screenpal.com/plans" },
+    { "label": "Sendspark Pricing", "url": "https://www.sendspark.com/pricing" },
+    { "label": "Tella Pricing", "url": "https://www.tella.com/pricing" },
+    { "label": "Vmaker Pricing", "url": "https://www.vmaker.com/pricing" },
+    { "label": "Zight Pricing", "url": "https://zight.com/pricing/" },
+    { "label": "Bunny Stream Pricing", "url": "https://bunny.net/pricing/stream/" },
+    { "label": "Dacast Pricing", "url": "https://www.dacast.com/pricing/" },
+    { "label": "Spotlightr Pricing", "url": "https://spotlightr.com/pricing/" },
+    { "label": "SproutVideo Pricing", "url": "https://sproutvideo.com/pricing" },
+    { "label": "Vimeo Pricing", "url": "https://vimeo.com/pricing" },
+    { "label": "Wistia Pricing", "url": "https://wistia.com/pricing" }
+  ]
+}

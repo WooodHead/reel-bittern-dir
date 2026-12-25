@@ -1,0 +1,170 @@
+{
+  "slug": "podcast-hosting-and-streaming-studio-pricing-2026",
+  "title": "播客托管与直播演播室定价采购指南（2026）",
+  "subtitle": "2026 年 12 月核验的 8 家播客制作平台与 4 家直播演播室美元公开价目表，附全年成本对比与开源替代方案。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供采购与价格参考（核验日期：2026-12-25），不构成法律意见、许可证咨询、版权审查、广电播出合规审核或合成媒体肖像授权。签约前请前往各厂商官方定价页核实最新条款、配额、税费与附加费用。本目录不收录任何盗版或侵权下载工具。",
+  "sections": [
+    {
+      "heading": "核心结论与收录范围",
+      "paragraphs": [
+        "ReelBittern 目录共收录 174 个音视频与直播平台，其中商业付费 20 个、免费增值 16 个、通过 SPDX 清晰核验的活跃开源项目 14 个（合计 50 个有公开定价或开源项目），其余 124 个为询价模式。",
+        "按类别看，播客制作类共 31 个平台（商业付费 7 个、免费增值 1 个、清晰 SPDX 开源 2 个、询价 21 个）；直播演播室类共 34 个平台（商业付费 1 个、免费增值 3 个、清晰 SPDX 开源 2 个、询价 28 个）。",
+        "截至 2026-12-25，上述两类共有 12 家平台公布了可核验的美元价目表。这 12 家全部采用按档位固定计费，不按成员席位叠加收费，方便个人主播与小型制作团队预估年度预算。按年付折算，入门付费价位从每月 $10（OneStream Live Basic）到 $24（Riverside Pro）；按月付计，入门付费价位从每月 $15（Buzzsprout Entry Paid、Simplecast Basic 与 OneStream Live Basic）到 $35（Riverside Pro）。"
+      ],
+      "bullets": [
+        "播客制作 8 家核验平台：Riverside、Transistor、Buzzsprout、Captivate、Podbean、Castos、Simplecast、Spreaker。",
+        "直播演播室 4 家核验平台：StreamYard、Restream、Ecamm Live、OneStream Live。",
+        "免费版分布：12 家中有 4 家提供 $0 免费档（Spreaker、StreamYard、Restream、OneStream Live）。"
+      ]
+    },
+    {
+      "heading": "播客制作与远程录制公开价目表（8 家）",
+      "paragraphs": [
+        "播客团队的预算通常分为两部分：远程高清录制工具（本表中的 Riverside）以及 RSS 托管分发平台（Transistor、Buzzsprout、Captivate、Podbean、Castos、Simplecast 与 Spreaker）。录制视频访谈的团队通常会同时采购一套录制软件与一套托管服务。",
+        "下表仅列示 2026-12-25 在官方定价页核验到的美元价格与档位，附加功能、上传时长与下载上限以各家实时页面为准。"
+      ],
+      "table": {
+        "headers": ["平台", "收费模式", "入门付费档（年付折算 / 月付）", "其余已核验档位（美元）", "主要用途"],
+        "rows": [
+          ["Riverside", "商业付费", "Pro：$24/月（年付 $288/年）/ 月付 $35/月", "Grow 年付 $34/月（月付 $45/月）；Webinar 年付 $79/月（月付 $99/月）", "本地 4K 远程录制演播室"],
+          ["Transistor", "商业付费", "Starter：约 $15.83/月（年付约省 17%）/ 月付 $19/月", "Pro $49/月；Business $99/月", "多节目托管与私密订阅源"],
+          ["Buzzsprout", "商业付费", "Entry Paid：$15/月（年付）/ $15/月（月付）", "$25/月；$30/月（另可选 $5/月附加项）", "含目录分发、章节与统计的托管"],
+          ["Captivate", "商业付费", "Personal：$17/月（年付）/ 月付 $19/月", "Professional $44/月；Business $90/月", "不限节目数的增长型托管"],
+          ["Podbean", "商业付费", "Unlimited Audio：$12/月（年付）/ 月付 $17/月", "Plus 年付 $29/月（月付 $39/月）；Network 年付 $79/月（月付 $99/月）；$129/月档", "不限音频流量托管与变现工具"],
+          ["Castos", "商业付费", "Starter：$15.83/月（年付 $190/年）/ 月付 $19/月", "Growth $490/年；Pro $990/年", "支持 WordPress 同步的音频与私密托管"],
+          ["Simplecast", "商业付费", "Basic：$13.50/月（年付）/ 月付 $15/月", "Essential 年付 $31.50/月（月付 $35/月）", "播客托管与发布管理"],
+          ["Spreaker", "免费增值", "On-Air Talent：$20/月（年付）/ $20/月（月付）", "Free $0；Broadcaster $50/月；Anchorman $250/月", "含动态广告插入功能的托管平台"]
+        ]
+      },
+      "bullets": [
+        "Riverside（官网实时核验）：Pro 年付 $24/月（$288/年）、月付 $35/月；Grow 年付 $34/月、月付 $45/月；Webinar 年付 $79/月、月付 $99/月。",
+        "Transistor 与 Castos 入门档接近：两者月付 Starter 均为 $19/月，年付折算均约 $15.83/月。其中 Transistor 标注年付优惠 17%，Castos 明确按年标价 $190/年、$490/年与 $990/年。",
+        "Buzzsprout 与 Spreaker：Buzzsprout 付费托管分为 $15/月、$25/月、$30/月三档，另提供 $5/月可选附加项；Spreaker 依次为免费 $0、On-Air Talent $20/月、Broadcaster $50/月、Anchorman $250/月。",
+        "Podbean 价格阶梯：已核验公开数值包含入门 $12/月（年付）与 $17/月（月付）、Plus $29/$39、Network $79/$99 及 $129 档。",
+        "Simplecast 与 Captivate：Simplecast 入门仅 $13.50/月（年付）或 $15/月（月付），Essential 为 $31.50/$35；Captivate 三档为 Personal $17/$19、Professional $44/月、Business $90/月。"
+      ]
+    },
+    {
+      "heading": "直播演播室与多平台推流公开价目表（4 家）",
+      "paragraphs": [
+        "浏览器端演播室（StreamYard、Restream 与 OneStream Live）对电脑配置要求低，适合多人连麦访谈与多平台同步直播；Ecamm Live 则面向 macOS 创作者，提供桌面端画面切换与嘉宾信号接入。",
+        "其中 3 家提供 $0 免费版，采购团队可先完成画质与声音稳定性测试，再按多路推流与团队协作需求升级付费档。"
+      ],
+      "table": {
+        "headers": ["平台", "收费模式", "入门付费档（年付折算 / 月付）", "其余已核验档位（美元）", "主要用途"],
+        "rows": [
+          ["OneStream Live", "免费增值", "Basic：$10/月（年付）/ 月付 $15/月", "Free $0；Standard 年付 $30/月（月付 $39/月）；Pro 年付 $49/月（月付 $99/月）", "云端直播与预录视频定时推流"],
+          ["StreamYard", "免费增值", "Core：$14/月（年付）/ 月付 $18/月", "Free $0；Advanced 年付 $35/月（月付 $44/月）；Teams 年付 $68/月（月付 $88/月）", "支持嘉宾画面的浏览器直播演播室"],
+          ["Ecamm Live", "商业付费", "Standard：$16/月（年付 $192/年）/ 月付 $20/月", "Pro 年付 $32/月（$384/年）", "macOS 桌面端直播制作演播室"],
+          ["Restream", "免费增值", "Standard：$19/月（年付）/ 月付 $29/月", "Free $0；Pro 年付 $49/月（月付 $59/月）；Business 年付 $239/月（月付 $299/月）", "多平台推流中心与浏览器演播室"]
+        ]
+      },
+      "bullets": [
+        "高阶档年付差价明显：OneStream Live Pro 从月付 $99/月降至年付 $49/月；Restream Business 从月付 $299/月降至年付 $239/月。",
+        "macOS 专属选择：Ecamm Live 是本组中唯一的原生 macOS 桌面演播室，年付 Standard 为 $16/月（$192/年），Pro 为 $32/月（$384/年）。",
+        "团队档预算可控：StreamYard Teams 年付 $68/月（月付 $88/月），仍按固定档位计费，小型直播团队月均支出低于 $100。"
+      ]
+    },
+    {
+      "heading": "全年总支出对比：年付 vs 月付（入门付费档）",
+      "paragraphs": [
+        "财务核算预算时应直接比较 12 个月的现金总支出，而非只看单月标价。下表完全依据 2026-12-25 核验价目表计算各家入门付费档的全年金额。"
+      ],
+      "table": {
+        "headers": ["平台（入门付费档）", "年付全年总价", "按月付 × 12 个月", "年付节省金额"],
+        "rows": [
+          ["OneStream Live（Basic）", "$120.00/年（$10/月）", "$180.00/年（$15/月）", "$60.00/年"],
+          ["Podbean（Unlimited Audio）", "$144.00/年（$12/月）", "$204.00/年（$17/月）", "$60.00/年"],
+          ["Simplecast（Basic）", "$162.00/年（$13.50/月）", "$180.00/年（$15/月）", "$18.00/年"],
+          ["StreamYard（Core）", "$168.00/年（$14/月）", "$216.00/年（$18/月）", "$48.00/年"],
+          ["Buzzsprout（Entry Paid）", "$180.00/年（$15/月）", "$180.00/年（$15/月）", "$0.00/年"],
+          ["Transistor（Starter）", "约 $189.96/年（约 $15.83/月）", "$228.00/年（$19/月）", "约 $38.04/年（约 17%）"],
+          ["Castos（Starter）", "$190.00/年（$15.83/月）", "$228.00/年（$19/月）", "$38.00/年"],
+          ["Ecamm Live（Standard）", "$192.00/年（$16/月）", "$240.00/年（$20/月）", "$48.00/年"],
+          ["Captivate（Personal）", "$204.00/年（$17/月）", "$228.00/年（$19/月）", "$24.00/年"],
+          ["Restream（Standard）", "$228.00/年（$19/月）", "$348.00/年（$29/月）", "$120.00/年"],
+          ["Spreaker（On-Air Talent）", "$240.00/年（$20/月）", "$240.00/年（$20/月）", "$0.00/年"],
+          ["Riverside（Pro）", "$288.00/年（$24/月）", "$420.00/年（$35/月）", "$132.00/年"]
+        ]
+      },
+      "bullets": [
+        "入门档节省金额最高：Riverside Pro 年付可省 $132/年，Restream Standard 年付可省 $120/年。",
+        "无年付差价项目：Buzzsprout Entry Paid（$15/月）与 Spreaker On-Air Talent（$20/月）在入门档未体现年付差价，适合按季停播或短期测试的节目。"
+      ]
+    },
+    {
+      "heading": "开源替代方案与常见预算组合",
+      "paragraphs": [
+        "具备自建运维能力的团队，可参考本目录两类下已通过 SPDX 清晰核验的 4 个活跃开源项目。采用自托管方案后，软件授权费虽可下降，但仍需单独计入服务器、存储、分发带宽、备份与人力维护开支。"
+      ],
+      "table": {
+        "headers": ["GitHub 仓库", "所属类别", "SPDX 许可证", "星标数", "最近提交日期"],
+        "rows": [
+          ["obsproject/obs-studio", "streaming-studios", "GPL-2.0", "81,660", "2026-12-24"],
+          ["owncast/owncast", "streaming-studios", "MIT", "11,779", "2026-12-23"],
+          ["AzuraCast/AzuraCast", "podcast-production", "AGPL-3.0", "4,157", "2026-12-24"],
+          ["ad-aures/castopod", "podcast-production", "AGPL-3.0", "886", "2026-12-18"]
+        ]
+      },
+      "bullets": [
+        "单人纯音频播客组合：Podbean Unlimited Audio（年付 $12/月）或 Simplecast Basic（年付 $13.50/月），全年托管费为 $144 至 $162。",
+        "远程视频访谈播客组合：Riverside Pro（年付 $24/月，$288/年）搭配 Transistor Starter（年付约 $15.83/月）或 Captivate Personal（年付 $17/月），税前及无附加项的年度软件总支出约 $478 至 $492。",
+        "每周直播与多平台推流组合：OneStream Live Basic（年付 $10/月）或 StreamYard Core（年付 $14/月），全年支出 $120 至 $168；技术团队也可使用 OBS Studio（GPL-2.0）搭配 Owncast（MIT），预算主要集中在云主机与带宽。"
+      ]
+    },
+    {
+      "heading": "签约前采购核查清单",
+      "paragraphs": [
+        "公开标价仅代表基础档费用。建议在月付试用期结束、转为年付前完成下列核查。"
+      ],
+      "bullets": [
+        "核实用量限制：确认播客托管的月度上传时长、历史单集保留规则与下载总量上限，以及直播演播室的时长、嘉宾人数与同步推流目标数量。",
+        "确认数据可迁移性：测试 RSS 301 重定向迁移能力、本地原始音视频分轨导出以及字幕/章节文件下载格式。",
+        "核查续费与退订条款：确认首年优惠价是否会在续费时恢复原价，并留意退订与降档的提前通知期限。",
+        "单独处理版权与合规：软件订阅费不包含背景音乐授权、嘉宾肖像使用同意书、商标核查、广告披露义务或广电合规审查。涉及商业分发或跨地区播出时，请由合格法务人员审核。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Riverside 能否直接替代 Transistor、Buzzsprout 或 Podbean 等播客托管平台？",
+      "a": "不能。在 ReelBittern 核验目录中，Riverside（Pro 年付 $24/月、月付 $35/月；Grow $34/$45；Webinar $79/$99）定位为本地 4K 远程录制演播室。多数团队仍需在导出成品后，交由 Transistor、Buzzsprout、Captivate、Podbean、Castos、Simplecast 或 Spreaker 完成 RSS 托管与平台分发。"
+    },
+    {
+      "q": "哪家已核验平台的年付入门价最低？",
+      "a": "直播演播室中，OneStream Live Basic 年付 $10/月（月付 $15/月）最低。播客制作类中，Podbean Unlimited Audio 年付 $12/月（月付 $17/月）最低，其次是 Simplecast Basic 年付 $13.50/月（月付 $15/月）。"
+    },
+    {
+      "q": "哪些已核验平台提供 $0 免费版？",
+      "a": "12 家中有 4 家提供 $0 免费档：播客制作类的 Spreaker，以及直播演播室类的 StreamYard、Restream 和 OneStream Live。"
+    },
+    {
+      "q": "同时运营多档节目时，为何常对比 Transistor、Castos 和 Captivate？",
+      "a": "这三家均采用固定档位计费而非按人数收费：Transistor 为 Starter（年付约 $15.83/月、月付 $19/月）、Pro（$49/月）、Business（$99/月）；Castos 为 Starter（$190/年、月付 $19/月）、Growth（$490/年）、Pro（$990/年）；Captivate 为 Personal（$17/$19）、Professional（$44/月）、Business（$90/月）。采购前需在官网核对各档位允许的节目数量、私密源名额与月度总下载量。"
+    },
+    {
+      "q": "本文的价格与开源信息是否包含法律或版权审查？",
+      "a": "不包含。本文所有数据均为 2026-12-25 核验的公开采购参考信息，不构成法律意见、许可证咨询、版权审查、广电播出合规审核或合成媒体肖像授权。"
+    }
+  ],
+  "sources": [
+    { "label": "Riverside 官方定价", "url": "https://riverside.fm/pricing" },
+    { "label": "Transistor 官方定价", "url": "https://transistor.fm/pricing/" },
+    { "label": "Buzzsprout 官方定价", "url": "https://www.buzzsprout.com/pricing" },
+    { "label": "Captivate 官方定价", "url": "https://www.captivate.fm/pricing" },
+    { "label": "Podbean 官方定价", "url": "https://www.podbean.com/podcast-hosting-pricing" },
+    { "label": "Castos 官方定价", "url": "https://castos.com/pricing/" },
+    { "label": "Simplecast 官方定价", "url": "https://www.simplecast.com/pricing" },
+    { "label": "Spreaker 官方方案", "url": "https://www.spreaker.com/plans" },
+    { "label": "StreamYard 官方定价", "url": "https://streamyard.com/pricing" },
+    { "label": "Restream 官方定价", "url": "https://restream.io/pricing" },
+    { "label": "Ecamm Live 官方定价", "url": "https://www.ecamm.com/pricing/" },
+    { "label": "OneStream Live 官方定价", "url": "https://onestream.live/pricing" },
+    { "label": "OBS Studio（GitHub）", "url": "https://github.com/obsproject/obs-studio" },
+    { "label": "Owncast（GitHub）", "url": "https://github.com/owncast/owncast" },
+    { "label": "AzuraCast（GitHub）", "url": "https://github.com/AzuraCast/AzuraCast" },
+    { "label": "Castopod（GitHub）", "url": "https://github.com/ad-aures/castopod" },
+    { "label": "ReelBittern 目录首页", "url": "https://reelbittern.windseed.app" }
+  ]
+}

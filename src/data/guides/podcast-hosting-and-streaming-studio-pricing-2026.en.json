@@ -1,0 +1,170 @@
+{
+  "slug": "podcast-hosting-and-streaming-studio-pricing-2026",
+  "title": "Podcast Hosting & Streaming Studio Pricing Guide (2026)",
+  "subtitle": "Verified December 2026 USD rate cards for 8 podcast production and 4 live-streaming studio platforms, with annual cost comparisons and open-source alternatives.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing reference only (verified 2026-12-25). This guide is NOT legal advice, license counsel, copyright clearance, broadcast compliance review, or synthetic-media likeness authorization. Always confirm live terms, quotas, taxes, and add-on fees directly on vendor pricing pages before signing a contract. Zero piracy or copyright-downloader tools are listed.",
+  "sections": [
+    {
+      "heading": "Executive Summary & Catalog Scope",
+      "paragraphs": [
+        "Across ReelBittern's 174 tracked media platforms (20 commercial, 16 freemium, 14 clean-SPDX active open-source projects, and 124 quote-only vendors), podcast production accounts for 31 platforms and streaming studios account for 34 platforms.",
+        "This guide examines all 12 platforms in those two categories with verified public USD rate cards as of 2026-12-25: 8 podcast production platforms (7 commercial, 1 freemium) and 4 live-streaming studios (1 commercial, 3 freemium). Every single one of these 12 rate cards uses flat-tier billing rather than per-seat licensing, keeping starter costs predictable for solo hosts and small production desks.",
+        "Published annual entry prices range from $10/mo (OneStream Live Basic) to $24/mo (Riverside Pro), while monthly entry prices range from $15/mo (Buzzsprout Entry Paid, Simplecast Basic, and OneStream Live Basic) to $35/mo (Riverside Pro)."
+      ],
+      "bullets": [
+        "Podcast production catalog breakdown: 31 total platforms (7 commercial, 1 freemium, 2 clean-SPDX active OSS, 21 quote-only).",
+        "Streaming studios catalog breakdown: 34 total platforms (1 commercial, 3 freemium, 2 clean-SPDX active OSS, 28 quote-only).",
+        "Billing structure: All 12 verified USD rate cards publish flat-tier plans; 4 of the 12 offer a $0 free tier (Spreaker, StreamYard, Restream, and OneStream Live)."
+      ]
+    },
+    {
+      "heading": "Podcast Production & Remote Recording Rate Cards (8 Platforms)",
+      "paragraphs": [
+        "Podcast production budgets usually split into two distinct functions: remote recording studios (represented here by Riverside) and RSS hosting/distribution platforms (Transistor, Buzzsprout, Captivate, Podbean, Castos, Simplecast, and Spreaker). Teams recording video interviews remotely often pair a recording studio with a dedicated hosting plan.",
+        "Note that vendor tiers reflect public rate cards verified on 2026-12-25. Optional add-ons, download ceilings, and private feed caps vary by tier and should be checked before purchase."
+      ],
+      "table": {
+        "headers": ["Platform", "Model", "Entry Plan (Annual / Monthly)", "Other Verified Tiers (USD)", "Primary Role"],
+        "rows": [
+          ["Riverside", "Commercial", "Pro: $24/mo annual ($288/yr) / $35/mo monthly", "Grow $34/mo annual ($45/mo monthly); Webinar $79/mo annual ($99/mo monthly)", "Local 4K remote recording studio"],
+          ["Transistor", "Commercial", "Starter: ~$15.83/mo annual (~17% off) / $19/mo monthly", "Pro $49/mo; Business $99/mo", "Multi-show hosting & private feeds"],
+          ["Buzzsprout", "Commercial", "Entry Paid: $15/mo annual / $15/mo monthly", "$25/mo; $30/mo ($5/mo optional add-on)", "Hosting with directories, chapters & stats"],
+          ["Captivate", "Commercial", "Personal: $17/mo annual / $19/mo monthly", "Professional $44/mo; Business $90/mo", "Growth hosting with unlimited shows"],
+          ["Podbean", "Commercial", "Unlimited Audio: $12/mo annual / $17/mo monthly", "Plus $29/mo annual ($39/mo monthly); Network $79/mo annual ($99/mo monthly); $129/mo tier", "Unlimited audio hosting & monetization"],
+          ["Castos", "Commercial", "Starter: $15.83/mo annual ($190/yr) / $19/mo monthly", "Growth $490/yr; Pro $990/yr", "Audio & private hosting with WordPress sync"],
+          ["Simplecast", "Commercial", "Basic: $13.50/mo annual / $15/mo monthly", "Essential $31.50/mo annual ($35/mo monthly)", "Podcast hosting & publishing"],
+          ["Spreaker", "Freemium", "On-Air Talent: $20/mo annual / $20/mo monthly", "Free $0; Broadcaster $50/mo; Anchorman $250/mo", "Hosting with dynamic ad insertion tools"]
+        ]
+      },
+      "bullets": [
+        "Riverside (live pricing verified): Pro is $24/mo billed annually ($288/yr) or $35/mo monthly; Grow is $34/mo annual ($45/mo monthly); Webinar is $79/mo annual ($99/mo monthly).",
+        "Transistor vs. Castos at entry: Both list a $19/mo monthly Starter plan and ~$15.83/mo on annual billing (Transistor notes a 17% annual discount; Castos explicitly lists $190/yr, $490/yr, and $990/yr).",
+        "Buzzsprout & Spreaker flat entry rates: Buzzsprout lists paid hosting tiers at $15/mo, $25/mo, and $30/mo with a $5/mo optional add-on; Spreaker lists Free ($0), On-Air Talent ($20/mo), Broadcaster ($50/mo), and Anchorman ($250/mo).",
+        "Podbean tier ladder: Verified published numbers cover $12/mo annual ($17/mo monthly) on Unlimited Audio, $29/$39 on Plus, $79/$99 on Network, and a $129 tier.",
+        "Simplecast & Captivate: Simplecast keeps entry low at $13.50/mo annual ($15/mo monthly) and $31.50/$35 on Essential; Captivate offers Personal ($17/$19), Professional ($44/mo), and Business ($90/mo)."
+      ]
+    },
+    {
+      "heading": "Live-Streaming Studio & Multistreaming Rate Cards (4 Platforms)",
+      "paragraphs": [
+        "Browser-based studios (StreamYard, Restream, and OneStream Live) lower hardware requirements for panel interviews and multistreaming, while Ecamm Live targets macOS creators who want native desktop switching and guest feeds.",
+        "Three of the four studios offer $0 free tiers for initial testing, making it straightforward to check audio-video stability before upgrading to paid tiers for multi-destination output or team seats."
+      ],
+      "table": {
+        "headers": ["Platform", "Model", "Entry Paid Plan (Annual / Monthly)", "Other Verified Tiers (USD)", "Primary Role"],
+        "rows": [
+          ["OneStream Live", "Freemium", "Basic: $10/mo annual / $15/mo monthly", "Free $0; Standard $30/mo annual ($39/mo monthly); Pro $49/mo annual ($99/mo monthly)", "Cloud live & pre-recorded streaming"],
+          ["StreamYard", "Freemium", "Core: $14/mo annual / $18/mo monthly", "Free $0; Advanced $35/mo annual ($44/mo monthly); Teams $68/mo annual ($88/mo monthly)", "Browser live studio with guest panels"],
+          ["Ecamm Live", "Commercial", "Standard: $16/mo annual ($192/yr) / $20/mo monthly", "Pro $32/mo annual ($384/yr)", "macOS live production studio"],
+          ["Restream", "Freemium", "Standard: $19/mo annual / $29/mo monthly", "Free $0; Pro $49/mo annual ($59/mo monthly); Business $239/mo annual ($299/mo monthly)", "Multistreaming hub & browser studio"]
+        ]
+      },
+      "bullets": [
+        "Annual savings are steep on streaming hubs: OneStream Live Pro drops from $99/mo monthly to $49/mo annual, and Restream Business drops from $299/mo monthly to $239/mo annual.",
+        "macOS specialization: Ecamm Live is the sole native macOS desktop studio in this verified set, priced at $16/mo ($192/yr) for Standard and $32/mo ($384/yr) for Pro on annual billing.",
+        "Team scaling jump: StreamYard Teams lists $68/mo annual ($88/mo monthly), keeping small broadcast desks under $100/mo without per-seat charges."
+      ]
+    },
+    {
+      "heading": "12-Month Cost Comparison: Annual vs. Monthly Billing",
+      "paragraphs": [
+        "Finance teams comparing entry-tier budgets should evaluate 12-month cash outlay rather than headline monthly stickers. The table below calculates annual totals for each platform's verified entry paid plan strictly from the published 2026-12-25 rate cards."
+      ],
+      "table": {
+        "headers": ["Platform (Entry Plan)", "Annual Plan (12 mo)", "Monthly Plan (× 12)", "Annual Billing Savings"],
+        "rows": [
+          ["OneStream Live (Basic)", "$120.00/yr ($10/mo)", "$180.00/yr ($15/mo)", "$60.00/yr"],
+          ["Podbean (Unlimited Audio)", "$144.00/yr ($12/mo)", "$204.00/yr ($17/mo)", "$60.00/yr"],
+          ["Simplecast (Basic)", "$162.00/yr ($13.50/mo)", "$180.00/yr ($15/mo)", "$18.00/yr"],
+          ["StreamYard (Core)", "$168.00/yr ($14/mo)", "$216.00/yr ($18/mo)", "$48.00/yr"],
+          ["Buzzsprout (Entry Paid)", "$180.00/yr ($15/mo)", "$180.00/yr ($15/mo)", "$0.00/yr"],
+          ["Transistor (Starter)", "~$189.96/yr (~$15.83/mo)", "$228.00/yr ($19/mo)", "~$38.04/yr (~17% off)"],
+          ["Castos (Starter)", "$190.00/yr ($15.83/mo)", "$228.00/yr ($19/mo)", "$38.00/yr"],
+          ["Ecamm Live (Standard)", "$192.00/yr ($16/mo)", "$240.00/yr ($20/mo)", "$48.00/yr"],
+          ["Captivate (Personal)", "$204.00/yr ($17/mo)", "$228.00/yr ($19/mo)", "$24.00/yr"],
+          ["Restream (Standard)", "$228.00/yr ($19/mo)", "$348.00/yr ($29/mo)", "$120.00/yr"],
+          ["Spreaker (On-Air Talent)", "$240.00/yr ($20/mo)", "$240.00/yr ($20/mo)", "$0.00/yr"],
+          ["Riverside (Pro)", "$288.00/yr ($24/mo)", "$420.00/yr ($35/mo)", "$132.00/yr"]
+        ]
+      },
+      "bullets": [
+        "Largest dollar savings at entry: Riverside Pro ($132/yr saved) and Restream Standard ($120/yr saved) reward annual commitments most heavily.",
+        "Zero-penalty monthly flexibility: Buzzsprout Entry Paid ($15/mo) and Spreaker On-Air Talent ($20/mo) show no listed annual discount difference at the entry tier, making monthly billing practical for seasonal series."
+      ]
+    },
+    {
+      "heading": "Open-Source Alternatives & Example Budget Stacks",
+      "paragraphs": [
+        "Teams with self-hosting expertise can reduce SaaS license spend by pairing or replacing commercial platforms with the 4 clean-SPDX active open-source tools cataloged in these two categories. Note that self-hosting shifts expenses to servers, storage, CDN bandwidth, backups, and staff maintenance time."
+      ],
+      "table": {
+        "headers": ["Repository", "Category", "SPDX License", "GitHub Stars", "Last Pushed"],
+        "rows": [
+          ["obsproject/obs-studio", "streaming-studios", "GPL-2.0", "81,660", "2026-12-24"],
+          ["owncast/owncast", "streaming-studios", "MIT", "11,779", "2026-12-23"],
+          ["AzuraCast/AzuraCast", "podcast-production", "AGPL-3.0", "4,157", "2026-12-24"],
+          ["ad-aures/castopod", "podcast-production", "AGPL-3.0", "886", "2026-12-18"]
+        ]
+      },
+      "bullets": [
+        "Solo audio podcast stack: Podbean Unlimited Audio ($12/mo annual) or Simplecast Basic ($13.50/mo annual), totaling $144–$162/yr for managed hosting without separate recording software.",
+        "Remote video interview stack: Riverside Pro ($24/mo annual, $288/yr) paired with Transistor Starter (~$15.83/mo annual) or Captivate Personal ($17/mo annual) totals roughly $478–$492/yr before taxes or add-ons.",
+        "Weekly live-streaming & multistream stack: OneStream Live Basic ($10/mo annual) or StreamYard Core ($14/mo annual) covers browser-based production at $120–$168/yr; technical teams can combine OBS Studio (GPL-2.0) with Owncast (MIT) and budget strictly for cloud hosting and bandwidth."
+      ]
+    },
+    {
+      "heading": "Procurement Checklist Before Committing",
+      "paragraphs": [
+        "Published tier prices only tell part of the operational story. Run through the checklist below during vendor trials before moving from monthly to annual billing."
+      ],
+      "bullets": [
+        "Verify metering caps: Check monthly upload hours (podcast hosts), episode retention rules, total download ceilings, live-streaming hours, and simultaneous output destinations.",
+        "Check ownership & export portability: Confirm RSS 301 redirect support, raw local audio/video track export, and transcript/chapter download formats before committing to annual plans.",
+        "Review renewal & cancellation terms: Confirm whether promotional annual rates revert at renewal, and test refund/downgrade notice windows.",
+        "Confirm rights & compliance separately: Software subscriptions do NOT grant music licensing, guest likeness releases, trademark clearance, ad-disclosure compliance, or broadcast regulatory approval. Obtain qualified legal review for commercial syndication."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Riverside replace a podcast host like Transistor, Buzzsprout, or Podbean?",
+      "a": "No. In ReelBittern's verified catalog, Riverside (Pro $24/mo annual / $35/mo monthly; Grow $34/$45; Webinar $79/$99) serves primarily as a local 4K remote recording studio. Most teams export episodes from Riverside and distribute RSS feeds through a dedicated podcast host such as Transistor, Buzzsprout, Captivate, Podbean, Castos, Simplecast, or Spreaker."
+    },
+    {
+      "q": "Which verified podcast or streaming platform has the lowest annual entry price?",
+      "a": "Among live-streaming studios, OneStream Live Basic starts at $10/mo billed annually ($15/mo monthly). Among podcast production platforms, Podbean Unlimited Audio starts at $12/mo billed annually ($17/mo monthly), followed by Simplecast Basic at $13.50/mo annual ($15/mo monthly)."
+    },
+    {
+      "q": "Which verified platforms offer a $0 free tier?",
+      "a": "Four of the 12 verified rate cards list a $0 free tier: Spreaker in podcast production, and StreamYard, Restream, and OneStream Live in streaming studios. Paid entry tiers remove free-tier limits or unlock higher production ceilings."
+    },
+    {
+      "q": "Why do multi-show teams compare Transistor, Castos, and Captivate?",
+      "a": "All three use flat-tier pricing rather than per-seat licensing: Transistor lists Starter (~$15.83/mo annual, $19/mo monthly), Pro ($49/mo), and Business ($99/mo); Castos lists Starter ($190/yr, $19/mo monthly), Growth ($490/yr), and Pro ($990/yr); Captivate lists Personal ($17/$19), Professional ($44/mo), and Business ($90/mo). Teams running multiple shows should verify show counts, private feed caps, and total monthly downloads on each vendor's live pricing page."
+    },
+    {
+      "q": "Are legal, copyright, or broadcast clearances included in these pricing figures?",
+      "a": "No. All pricing and open-source figures are informational procurement references verified on 2026-12-25. They do NOT constitute legal counsel, license advice, copyright clearance, broadcast compliance review, or synthetic-media likeness authorization."
+    }
+  ],
+  "sources": [
+    { "label": "Riverside Pricing", "url": "https://riverside.fm/pricing" },
+    { "label": "Transistor Pricing", "url": "https://transistor.fm/pricing/" },
+    { "label": "Buzzsprout Pricing", "url": "https://www.buzzsprout.com/pricing" },
+    { "label": "Captivate Pricing", "url": "https://www.captivate.fm/pricing" },
+    { "label": "Podbean Pricing", "url": "https://www.podbean.com/podcast-hosting-pricing" },
+    { "label": "Castos Pricing", "url": "https://castos.com/pricing/" },
+    { "label": "Simplecast Pricing", "url": "https://www.simplecast.com/pricing" },
+    { "label": "Spreaker Plans", "url": "https://www.spreaker.com/plans" },
+    { "label": "StreamYard Pricing", "url": "https://streamyard.com/pricing" },
+    { "label": "Restream Pricing", "url": "https://restream.io/pricing" },
+    { "label": "Ecamm Live Pricing", "url": "https://www.ecamm.com/pricing/" },
+    { "label": "OneStream Live Pricing", "url": "https://onestream.live/pricing" },
+    { "label": "OBS Studio (GitHub)", "url": "https://github.com/obsproject/obs-studio" },
+    { "label": "Owncast (GitHub)", "url": "https://github.com/owncast/owncast" },
+    { "label": "AzuraCast (GitHub)", "url": "https://github.com/AzuraCast/AzuraCast" },
+    { "label": "Castopod (GitHub)", "url": "https://github.com/ad-aures/castopod" },
+    { "label": "ReelBittern Directory", "url": "https://reelbittern.windseed.app" }
+  ]
+}
