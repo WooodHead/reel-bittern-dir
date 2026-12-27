@@ -3,40 +3,79 @@
   "name": "reel-bittern-dir",
   "main": "src/worker/index.ts",
   "compatibility_date": "2025-12-01",
-  "compatibility_flags": ["nodejs_compat"],
-  "observability": { "enabled": true },
-  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
   "env": {
     "dev": {
       "name": "reel-bittern-dir-dev",
-      "routes": [{ "pattern": "reelbittern-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "routes": [
+        {
+          "pattern": "reelbittern-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
       "vars": {
         "SITE_STAGE": "dev",
         "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
         "INDEXNOW_KEY": "af06c6cc6340bb9716084b25c9f37432"
       },
-      "d1_databases": [{
-        "binding": "DB",
-        "database_name": "reel-bittern-dir-db-dev",
-        "database_id": "8b0f2541-c90d-4190-88ce-d9b29cac4021"
-      }],
-      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "reel-bittern-dir-db-dev",
+          "database_id": "8b0f2541-c90d-4190-88ce-d9b29cac4021"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
     },
     "prod": {
       "name": "reel-bittern-dir",
-      "routes": [{ "pattern": "reelbittern.windseed.app/*", "zone_name": "windseed.app" }],
-      "triggers": { "crons": ["13 18 * * *"] },
+      "routes": [
+        {
+          "pattern": "reelbittern.windseed.app/*",
+          "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "reelbittern-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "13 18 * * *"
+        ]
+      },
       "vars": {
         "SITE_STAGE": "prod",
         "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
         "INDEXNOW_KEY": "af06c6cc6340bb9716084b25c9f37432"
       },
-      "d1_databases": [{
-        "binding": "DB",
-        "database_name": "reel-bittern-dir-db",
-        "database_id": "e292bfef-7519-4548-887c-a1d27adbab80"
-      }],
-      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "reel-bittern-dir-db",
+          "database_id": "e292bfef-7519-4548-887c-a1d27adbab80"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
     }
   }
 }
